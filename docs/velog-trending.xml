@@ -7,20 +7,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:31:53 +0000</lastBuildDate>
-    <item>
-      <title>3000명한테 300만원 기부했습니다.</title>
-      <link>https://velog.io/@harudle/3000명한테-300만원-기부했습니다-jn6njk5k</link>
-      <description>내 텅장이 뭣이 중헌디! 그저 사용자가 써주면 그만이여!</description>
-      <guid isPermaLink="false">https://velog.io/@harudle/3000명한테-300만원-기부했습니다-jn6njk5k</guid>
-      <pubDate>Tue, 01 Dec 2026 07:29:12 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 08:19:18 +0000</lastBuildDate>
     <item>
       <title>서류 난사로 진짜 합격이 될까?</title>
       <link>https://velog.io/@moduggagi/서류-난사로-진짜-합격이-될까</link>
       <description>아직도 채용공고 노션으로 관리하는 사람????? 🫪🫪</description>
       <guid isPermaLink="false">https://velog.io/@moduggagi/서류-난사로-진짜-합격이-될까</guid>
       <pubDate>Thu, 10 Dec 2026 06:31:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>3000명한테 300만원 기부했습니다.</title>
+      <link>https://velog.io/@harudle/3000명한테-300만원-기부했습니다-jn6njk5k</link>
+      <description>내 텅장이 뭣이 중헌디! 그저 사용자가 써주면 그만이여!</description>
+      <guid isPermaLink="false">https://velog.io/@harudle/3000명한테-300만원-기부했습니다-jn6njk5k</guid>
+      <pubDate>Tue, 01 Dec 2026 07:29:12 +0000</pubDate>
     </item>
     <item>
       <title>Velog, 글쓰기를 더 강력하게</title>
@@ -58,11 +58,11 @@
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
-      <title>신은 죽었다</title>
-      <link>https://velog.io/@lgwk0642/신은-죽었다</link>
-      <description>AI 시대로 가는 지금, 인간의 가치는 무엇이 정하는가</description>
-      <guid isPermaLink="false">https://velog.io/@lgwk0642/신은-죽었다</guid>
-      <pubDate>Wed, 02 Dec 2026 14:17:06 +0000</pubDate>
+      <title>자바를 다시 공부해보아요 (JVM)</title>
+      <link>https://velog.io/@jyc_20240101/자바를-다시-공부해보아요-JVM</link>
+      <description>AI로 코딩시켜놓는 놈이 AI랑 같이 다시 공부하는 Java</description>
+      <guid isPermaLink="false">https://velog.io/@jyc_20240101/자바를-다시-공부해보아요-JVM</guid>
+      <pubDate>Fri, 04 Dec 2026 23:38:16 +0000</pubDate>
     </item>
     <item>
       <title>버튼의 가격과 계산한 가격이 달랐다: 트레이딩 주문 UI에서 찾은 위험한 동작 5가지</title>
@@ -79,13 +79,6 @@
       <pubDate>Sun, 06 Dec 2026 23:03:34 +0000</pubDate>
     </item>
     <item>
-      <title>자바를 다시 공부해보아요 (JVM)</title>
-      <link>https://velog.io/@jyc_20240101/자바를-다시-공부해보아요-JVM</link>
-      <description>AI로 코딩시켜놓는 놈이 AI랑 같이 다시 공부하는 Java</description>
-      <guid isPermaLink="false">https://velog.io/@jyc_20240101/자바를-다시-공부해보아요-JVM</guid>
-      <pubDate>Fri, 04 Dec 2026 23:38:16 +0000</pubDate>
-    </item>
-    <item>
       <title>SKALA 스칼라 5기 모집 일정·지원 자격·채용 연계 총정리</title>
       <link>https://velog.io/@greenleaf0001/SKALA-스칼라-5기-모집-일정지원-자격채용-연계-총정리-62imv9bt</link>
       <description>비전공자의 AI·AX 취업 리서치 02 | 2026.12.01 SKALA 5기 지원 준비와 역대 모집 정보 분석 스칼라 알아보시는 분들, 혹시 판교에서도 장학금을 월 150만 원까지 받을 수 있다고 알고 계셨나요?</description>
@@ -93,17 +86,17 @@
       <pubDate>Wed, 02 Dec 2026 14:17:06 +0000</pubDate>
     </item>
     <item>
-      <title>출근길 지하철에서 마주한 메인페이지 로딩 성능 개선기 [4]</title>
-      <link>https://velog.io/@yereong/출근길-지하철에서-마주한-메인페이지-로딩-성능-개선기-4</link>
-      <description>메인페이지 로딩 성능 개선기 마지막 편이네요!! 첫 개선 작업을 시작했을 때 10.6초였던 LCP를 어디까지 줄였을지 맞춰보세요~!!</description>
-      <guid isPermaLink="false">https://velog.io/@yereong/출근길-지하철에서-마주한-메인페이지-로딩-성능-개선기-4</guid>
-      <pubDate>Tue, 01 Dec 2026 07:29:12 +0000</pubDate>
-    </item>
-    <item>
       <title>💬 AI와 일하며 잃은 것과 남은 것</title>
       <link>https://velog.io/@dev-hsl-960221/ai-era-developer-self-efficacy</link>
       <description>AI를 잘 쓴다는 말을 듣지만 나도 불안하다. AI 없이 구글링으로 만들던 때와 지금을 나란히 놓고 헤매며 배우던 시간처럼 잃은 것과 정하고 확인하고 책임지는 일처럼 그대로 남은 것을 적었다. 지금은 좋은 판단을 내렸을 때 힘을 얻는다.</description>
       <guid isPermaLink="false">https://velog.io/@dev-hsl-960221/ai-era-developer-self-efficacy</guid>
+      <pubDate>Tue, 01 Dec 2026 07:29:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>출근길 지하철에서 마주한 메인페이지 로딩 성능 개선기 [4]</title>
+      <link>https://velog.io/@yereong/출근길-지하철에서-마주한-메인페이지-로딩-성능-개선기-4</link>
+      <description>메인페이지 로딩 성능 개선기 마지막 편이네요!! 첫 개선 작업을 시작했을 때 10.6초였던 LCP를 어디까지 줄였을지 맞춰보세요~!!</description>
+      <guid isPermaLink="false">https://velog.io/@yereong/출근길-지하철에서-마주한-메인페이지-로딩-성능-개선기-4</guid>
       <pubDate>Tue, 01 Dec 2026 07:29:12 +0000</pubDate>
     </item>
     <item>
@@ -114,16 +107,10 @@
       <pubDate>Sat, 05 Dec 2026 22:54:52 +0000</pubDate>
     </item>
     <item>
-      <title>[SQLD] 제63회 SQLD 합격 후기 - 2주 공부하고 80점으로 합격한 방법</title>
-      <link>https://velog.io/@dmsxor434/SQLD-제63회-SQLD-합격-후기-2주-공부하고-80점으로-합격한-방법</link>
-      <guid isPermaLink="false">https://velog.io/@dmsxor434/SQLD-제63회-SQLD-합격-후기-2주-공부하고-80점으로-합격한-방법</guid>
-      <pubDate>Sun, 29 Nov 2026 22:58:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>띠링고 기획기 : 15년 된 문자 서비스를 혼자 다시 만들기</title>
-      <link>https://velog.io/@okko8522/띠링고-기획기-15년-된-문자-서비스를-혼자-다시-만들기</link>
-      <description>15년 된 아버지의 문자 서비스를 개발자 혼자 처음부터 다시 만들었어요. 띠링고 기획 의도부터 Next.js · NestJS 스택, 여섯 번 낸 인증 서류까지 훑는 0편.</description>
-      <guid isPermaLink="false">https://velog.io/@okko8522/띠링고-기획기-15년-된-문자-서비스를-혼자-다시-만들기</guid>
+      <title>Claude Code 팀은 코드를 어떻게 리뷰할까</title>
+      <link>https://velog.io/@endmoseung/claude-code-review</link>
+      <description>Claude Code 팀이 AI가 작성한 코드의 리뷰와 검증을 어떻게 운영하는지 다룬 글을 번역했습니다.</description>
+      <guid isPermaLink="false">https://velog.io/@endmoseung/claude-code-review</guid>
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
@@ -134,24 +121,10 @@
       <pubDate>Wed, 02 Dec 2026 14:17:06 +0000</pubDate>
     </item>
     <item>
-      <title>Claude Code 팀은 코드를 어떻게 리뷰할까</title>
-      <link>https://velog.io/@endmoseung/claude-code-review</link>
-      <description>Claude Code 팀이 AI가 작성한 코드의 리뷰와 검증을 어떻게 운영하는지 다룬 글을 번역했습니다.</description>
-      <guid isPermaLink="false">https://velog.io/@endmoseung/claude-code-review</guid>
-      <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>첫 프로젝트가 끝났다. 나는 좋은 PM이었을까</title>
-      <link>https://velog.io/@gkswltjr0725/첫-프로젝트가-끝났다.-나는-좋은-PM이었을까</link>
-      <description>지난 글의 마지막에는 이런 이야기를 남겼다. &gt; 다음에 쉐프에 관한 글을 쓸 때는 완성된 서비스를 소개할 수 있으면 좋겠다. 그때는 지금 어렵게 느끼는 것들을 얼마나 자연스럽게 설명할 수 있을지도 궁금하다. 그리고 드디어 쉐프가 학교 서버에 배포되었다. 다른 학우들...</description>
-      <guid isPermaLink="false">https://velog.io/@gkswltjr0725/첫-프로젝트가-끝났다.-나는-좋은-PM이었을까</guid>
-      <pubDate>Fri, 04 Dec 2026 23:38:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>🤖 설명서 챗봇 PoC를 만들고 평가 세트 48문항으로 채점했다</title>
-      <link>https://velog.io/@dev-hsl-960221/faq-chatbot-poc-eval-set</link>
-      <description>FAQ가 있는데도 같은 문의가 반복됐다. FAQ 챗봇을 PoC로 만들면서 API보다 평가 세트를 먼저 만들었고 48문항으로 일곱 번 채점한 과정을 정리했다.</description>
-      <guid isPermaLink="false">https://velog.io/@dev-hsl-960221/faq-chatbot-poc-eval-set</guid>
+      <title>띠링고 기획기 : 15년 된 문자 서비스를 혼자 다시 만들기</title>
+      <link>https://velog.io/@okko8522/띠링고-기획기-15년-된-문자-서비스를-혼자-다시-만들기</link>
+      <description>15년 된 아버지의 문자 서비스를 개발자 혼자 처음부터 다시 만들었어요. 띠링고 기획 의도부터 Next.js · NestJS 스택, 여섯 번 낸 인증 서류까지 훑는 0편.</description>
+      <guid isPermaLink="false">https://velog.io/@okko8522/띠링고-기획기-15년-된-문자-서비스를-혼자-다시-만들기</guid>
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
@@ -160,6 +133,13 @@
       <description>잠들어 있던 서비스를 부활시켜보겠읍니다.</description>
       <guid isPermaLink="false">https://velog.io/@ehddms0517/오픈소스-기여에-미친사람</guid>
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>첫 프로젝트가 끝났다. 나는 좋은 PM이었을까</title>
+      <link>https://velog.io/@gkswltjr0725/첫-프로젝트가-끝났다.-나는-좋은-PM이었을까</link>
+      <description>지난 글의 마지막에는 이런 이야기를 남겼다. &gt; 다음에 쉐프에 관한 글을 쓸 때는 완성된 서비스를 소개할 수 있으면 좋겠다. 그때는 지금 어렵게 느끼는 것들을 얼마나 자연스럽게 설명할 수 있을지도 궁금하다. 그리고 드디어 쉐프가 학교 서버에 배포되었다. 다른 학우들...</description>
+      <guid isPermaLink="false">https://velog.io/@gkswltjr0725/첫-프로젝트가-끝났다.-나는-좋은-PM이었을까</guid>
+      <pubDate>Fri, 04 Dec 2026 23:38:16 +0000</pubDate>
     </item>
     <item>
       <title>마이스터고 학생이 본 AI 시대의 개발자</title>
@@ -182,6 +162,13 @@
       <pubDate>Fri, 04 Dec 2026 23:38:16 +0000</pubDate>
     </item>
     <item>
+      <title>🤖 설명서 챗봇 PoC를 만들고 평가 세트 48문항으로 채점했다</title>
+      <link>https://velog.io/@dev-hsl-960221/faq-chatbot-poc-eval-set</link>
+      <description>FAQ가 있는데도 같은 문의가 반복됐다. FAQ 챗봇을 PoC로 만들면서 API보다 평가 세트를 먼저 만들었고 48문항으로 일곱 번 채점한 과정을 정리했다.</description>
+      <guid isPermaLink="false">https://velog.io/@dev-hsl-960221/faq-chatbot-poc-eval-set</guid>
+      <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
+    </item>
+    <item>
       <title>카카오테크 캠퍼스 4기 회고</title>
       <link>https://velog.io/@hraverals/카카오테크-캠퍼스-4기-회고</link>
       <description>본 블로그 내용은 지난 충남대학교 알고리즘 학술동아리 ANA 주간 세미나 발표 내용에 기반하여 작성했습니다. 발표 자료 중 일부분을 그대로 인용하여 블로그를 적어보도록 하겠습니다. 표지 상태부터 심상치 않은데, 동아리 세미나였던만큼 발표 자료는 가볍게 만든 점 감안하고...</description>
@@ -196,10 +183,10 @@
       <pubDate>Sat, 28 Nov 2026 22:40:10 +0000</pubDate>
     </item>
     <item>
-      <title>🔒 레거시 테이블에서 @Version 없이 낙관적 락을 만들었다</title>
-      <link>https://velog.io/@dev-hsl-960221/lost-update-content-hash-version</link>
-      <description>두 사람이 같은 단어를 열고 차례로 저장하면 나중 저장이 앞 저장을 조용히 덮어쓴다. PHP 레거시도 함께 고치는 테이블이라 @Version을 쓸 수 없어서 내용으로 version을 계산해 막은 과정을 정리했다.</description>
-      <guid isPermaLink="false">https://velog.io/@dev-hsl-960221/lost-update-content-hash-version</guid>
+      <title>방치된 노트북으로 홈 서버 구축하기 (2)</title>
+      <link>https://velog.io/@jujini31/방치된-노트북으로-홈-서버-구축하기-2</link>
+      <description>방치된 노트북으로 홈 서버 구축하기 (2)</description>
+      <guid isPermaLink="false">https://velog.io/@jujini31/방치된-노트북으로-홈-서버-구축하기-2</guid>
       <pubDate>Thu, 10 Dec 2026 06:31:53 +0000</pubDate>
     </item>
     <item>
@@ -210,11 +197,24 @@
       <pubDate>Wed, 09 Dec 2026 02:16:07 +0000</pubDate>
     </item>
     <item>
-      <title>방치된 노트북으로 홈 서버 구축하기 (2)</title>
-      <link>https://velog.io/@jujini31/방치된-노트북으로-홈-서버-구축하기-2</link>
-      <description>방치된 노트북으로 홈 서버 구축하기 (2)</description>
-      <guid isPermaLink="false">https://velog.io/@jujini31/방치된-노트북으로-홈-서버-구축하기-2</guid>
+      <title>🔒 레거시 테이블에서 @Version 없이 낙관적 락을 만들었다</title>
+      <link>https://velog.io/@dev-hsl-960221/lost-update-content-hash-version</link>
+      <description>두 사람이 같은 단어를 열고 차례로 저장하면 나중 저장이 앞 저장을 조용히 덮어쓴다. PHP 레거시도 함께 고치는 테이블이라 @Version을 쓸 수 없어서 내용으로 version을 계산해 막은 과정을 정리했다.</description>
+      <guid isPermaLink="false">https://velog.io/@dev-hsl-960221/lost-update-content-hash-version</guid>
       <pubDate>Thu, 10 Dec 2026 06:31:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude가 짠 코드, Claude 혼자 리뷰해도 될까? — Claude·Codex·Gemini 3중 AI 코드 리뷰 실전기</title>
+      <link>https://velog.io/@m05214/claude-codex-gemini-ai-code-review</link>
+      <description>요약: 코드는 Claude가 짜고, 리뷰는 Claude·Codex·Gemini 세 모델이 합니다. 리뷰는 그대로 반영하지 않고, 지적마다 Claude가 맞는지 다시 검증한 뒤 반영합니다.제 주력 AI 에이전트는 Claude Code입니다. 회사에서 Max 계정을 지원해...</description>
+      <guid isPermaLink="false">https://velog.io/@m05214/claude-codex-gemini-ai-code-review</guid>
+      <pubDate>Fri, 11 Dec 2026 08:19:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nginx로 확인한 프록시 캐시와 동시 요청 병합</title>
+      <link>https://velog.io/@holim8/Nginx로-확인한-프록시-캐시와-동시-요청-병합</link>
+      <guid isPermaLink="false">https://velog.io/@holim8/Nginx로-확인한-프록시-캐시와-동시-요청-병합</guid>
+      <pubDate>Fri, 11 Dec 2026 08:19:18 +0000</pubDate>
     </item>
   </channel>
 </rss>
