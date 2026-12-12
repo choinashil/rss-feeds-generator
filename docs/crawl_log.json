@@ -1,26 +1,6 @@
 {
   "history": [
     {
-      "timestamp": "2026-11-06T21:55:33.042059+00:00",
-      "feed": "inflearn_conference",
-      "status": "failure",
-      "error": "피드에서 항목을 찾을 수 없습니다. 채널 ID를 확인하세요."
-    },
-    {
-      "timestamp": "2026-11-07T20:39:39.533786+00:00",
-      "feed": "velog_trending",
-      "status": "success",
-      "count": 30,
-      "message": "docs/velog-trending.xml 생성 완료"
-    },
-    {
-      "timestamp": "2026-11-07T20:39:39.903232+00:00",
-      "feed": "naver_conference",
-      "status": "success",
-      "count": 0,
-      "message": "⚠️ 필터링된 영상 없음 - 빈 RSS 생성: docs/naver-conference.xml"
-    },
-    {
       "timestamp": "2026-11-07T20:39:40.059725+00:00",
       "feed": "inflearn_conference",
       "status": "success",
@@ -690,6 +670,27 @@
     },
     {
       "timestamp": "2026-12-11T08:19:18.910416+00:00",
+      "feed": "inflearn_conference",
+      "status": "success",
+      "count": 0,
+      "message": "⚠️ 필터링된 영상 없음 - 빈 RSS 생성: docs/inflearn-conference.xml"
+    },
+    {
+      "timestamp": "2026-12-12T08:34:11.273917+00:00",
+      "feed": "velog_trending",
+      "status": "success",
+      "count": 30,
+      "message": "docs/velog-trending.xml 생성 완료"
+    },
+    {
+      "timestamp": "2026-12-12T08:34:11.813342+00:00",
+      "feed": "naver_conference",
+      "status": "success",
+      "count": 0,
+      "message": "⚠️ 필터링된 영상 없음 - 빈 RSS 생성: docs/naver-conference.xml"
+    },
+    {
+      "timestamp": "2026-12-12T08:34:12.245650+00:00",
       "feed": "inflearn_conference",
       "status": "success",
       "count": 0,
