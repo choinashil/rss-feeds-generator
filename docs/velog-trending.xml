@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:34:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:43:16 +0000</lastBuildDate>
     <item>
       <title>서류 난사로 진짜 합격이 될까?</title>
       <link>https://velog.io/@moduggagi/서류-난사로-진짜-합격이-될까</link>
@@ -44,13 +44,6 @@
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
-      <title>영수증사진기가 100만원? 3만원에 만들기</title>
-      <link>https://velog.io/@jisung719/영수증사진기가-100만원-3만원에-만들기</link>
-      <description>동아리 부스나 모임에서 영수증 사진기가 있으면 좋겠다고 생각했다.. 잘못 봤나? 뭔 영수증 프린터가 100만 원이나 하는 거지? 그냥 저렴하게 직접 만들자!</description>
-      <guid isPermaLink="false">https://velog.io/@jisung719/영수증사진기가-100만원-3만원에-만들기</guid>
-      <pubDate>Sat, 12 Dec 2026 08:34:11 +0000</pubDate>
-    </item>
-    <item>
       <title>현대자동차 앱 공모전에서 떨어졌습니다....그치만 회고록은 써야지,, 🚗</title>
       <link>https://velog.io/@songyeonji_/현대자동차-앱-공모전에서-떨어졌습니다....그치만-회고록은-써야지</link>
       <description>새로운 프로젝트는 언제나 저를 설레게 합니다.새로운 기술, 새로운 사람들, 새로운 서비스.아직 작성하지 않은 코드는 버그도 없고, 아직 시작하지 않은 프로젝트는 뭐든 성공할 것 같습니다.문제는 그 이후입니다.&amp;lt;span style="border-width: 0 0 ...</description>
@@ -65,11 +58,11 @@
       <pubDate>Fri, 04 Dec 2026 23:38:16 +0000</pubDate>
     </item>
     <item>
-      <title>버튼의 가격과 계산한 가격이 달랐다: 트레이딩 주문 UI에서 찾은 위험한 동작 5가지</title>
-      <link>https://velog.io/@bonguynvan/버튼의-가격과-계산한-가격이-달랐다-트레이딩-주문-UI에서-찾은-위험한-동작-5가지</link>
-      <description>트레이딩 화면의 주문 UI를 브로커의 하루처럼 써 보면서 찾은 문제와 고친 방법을 정리했습니다. 다섯 가지 모두 차트는 멀쩡하게 그려지는데 돈이 걸리면 위험한 동작이었습니다.</description>
-      <guid isPermaLink="false">https://velog.io/@bonguynvan/버튼의-가격과-계산한-가격이-달랐다-트레이딩-주문-UI에서-찾은-위험한-동작-5가지</guid>
-      <pubDate>Wed, 02 Dec 2026 14:17:06 +0000</pubDate>
+      <title>영수증사진기가 100만원? 3만원에 만들기</title>
+      <link>https://velog.io/@jisung719/영수증사진기가-100만원-3만원에-만들기</link>
+      <description>동아리 부스나 모임에서 영수증 사진기가 있으면 좋겠다고 생각했다.. 잘못 봤나? 뭔 영수증 프린터가 100만 원이나 하는 거지? 그냥 저렴하게 직접 만들자!</description>
+      <guid isPermaLink="false">https://velog.io/@jisung719/영수증사진기가-100만원-3만원에-만들기</guid>
+      <pubDate>Sat, 12 Dec 2026 08:34:11 +0000</pubDate>
     </item>
     <item>
       <title>사용자의 84%는 어디서 떠났을까</title>
@@ -77,6 +70,13 @@
       <description>EP.4 퍼널 분석과 가설 검증 사이클을 통한 첫 사용 경험 개선</description>
       <guid isPermaLink="false">https://velog.io/@vlmbuyd/사용자의-84는-어디서-떠났을까</guid>
       <pubDate>Sun, 06 Dec 2026 23:03:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>버튼의 가격과 계산한 가격이 달랐다: 트레이딩 주문 UI에서 찾은 위험한 동작 5가지</title>
+      <link>https://velog.io/@bonguynvan/버튼의-가격과-계산한-가격이-달랐다-트레이딩-주문-UI에서-찾은-위험한-동작-5가지</link>
+      <description>트레이딩 화면의 주문 UI를 브로커의 하루처럼 써 보면서 찾은 문제와 고친 방법을 정리했습니다. 다섯 가지 모두 차트는 멀쩡하게 그려지는데 돈이 걸리면 위험한 동작이었습니다.</description>
+      <guid isPermaLink="false">https://velog.io/@bonguynvan/버튼의-가격과-계산한-가격이-달랐다-트레이딩-주문-UI에서-찾은-위험한-동작-5가지</guid>
+      <pubDate>Wed, 02 Dec 2026 14:17:06 +0000</pubDate>
     </item>
     <item>
       <title>SKALA 스칼라 5기 모집 일정·지원 자격·채용 연계 총정리</title>
@@ -121,10 +121,10 @@
       <pubDate>Wed, 02 Dec 2026 14:17:06 +0000</pubDate>
     </item>
     <item>
-      <title>띠링고 기획기 : 15년 된 문자 서비스를 혼자 다시 만들기</title>
-      <link>https://velog.io/@okko8522/띠링고-기획기-15년-된-문자-서비스를-혼자-다시-만들기</link>
-      <description>15년 된 아버지의 문자 서비스를 개발자 혼자 처음부터 다시 만들었어요. 띠링고 기획 의도부터 Next.js · NestJS 스택, 여섯 번 낸 인증 서류까지 훑는 0편.</description>
-      <guid isPermaLink="false">https://velog.io/@okko8522/띠링고-기획기-15년-된-문자-서비스를-혼자-다시-만들기</guid>
+      <title>마이스터고 학생이 본 AI 시대의 개발자</title>
+      <link>https://velog.io/@justcallmelight_/AI-시대의-개발자</link>
+      <description>최근 AI가 발전하면서 개발자라는 직업이 사라질 것이라는 이야기를 정말 많이 접하게 돼요. AI가 코드를 짜주고, 터미널을 조작하고, 오류를 해결하고, 이제는 컴퓨터를 직접 조작하거나 하나의 서비스를 처음부터 만들어 주기도 하니까요. 저는 현재 미림마이스</description>
+      <guid isPermaLink="false">https://velog.io/@justcallmelight_/AI-시대의-개발자</guid>
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
@@ -135,10 +135,10 @@
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
-      <title>마이스터고 학생이 본 AI 시대의 개발자</title>
-      <link>https://velog.io/@justcallmelight_/AI-시대의-개발자</link>
-      <description>최근 AI가 발전하면서 개발자라는 직업이 사라질 것이라는 이야기를 정말 많이 접하게 돼요. AI가 코드를 짜주고, 터미널을 조작하고, 오류를 해결하고, 이제는 컴퓨터를 직접 조작하거나 하나의 서비스를 처음부터 만들어 주기도 하니까요. 저는 현재 미림마이스</description>
-      <guid isPermaLink="false">https://velog.io/@justcallmelight_/AI-시대의-개발자</guid>
+      <title>띠링고 기획기 : 15년 된 문자 서비스를 혼자 다시 만들기</title>
+      <link>https://velog.io/@okko8522/띠링고-기획기-15년-된-문자-서비스를-혼자-다시-만들기</link>
+      <description>15년 된 아버지의 문자 서비스를 개발자 혼자 처음부터 다시 만들었어요. 띠링고 기획 의도부터 Next.js · NestJS 스택, 여섯 번 낸 인증 서류까지 훑는 0편.</description>
+      <guid isPermaLink="false">https://velog.io/@okko8522/띠링고-기획기-15년-된-문자-서비스를-혼자-다시-만들기</guid>
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
@@ -156,10 +156,11 @@
       <pubDate>Wed, 09 Dec 2026 02:16:07 +0000</pubDate>
     </item>
     <item>
-      <title>"클로드가 일을 고의로 망친다"는 의혹에 앤스로픽 "사보타주 훈련 없다" 공식 반박</title>
-      <link>https://velog.io/@bbzjun/클로드가-일을-고의로-망친다는-의혹에-앤스로픽-사보타주-훈련-없다-공식-반박-2026-11-28</link>
-      <guid isPermaLink="false">https://velog.io/@bbzjun/클로드가-일을-고의로-망친다는-의혹에-앤스로픽-사보타주-훈련-없다-공식-반박-2026-11-28</guid>
-      <pubDate>Fri, 04 Dec 2026 23:38:16 +0000</pubDate>
+      <title>🔬 AI에게는 마이크로매니지먼트가 통한다</title>
+      <link>https://velog.io/@dev-hsl-960221/ai-micromanagement-works</link>
+      <description>동료가 AI 꿀팁을 물었는데 바로 답하지 못했다. 돌아보니 프롬프트 요령도 화려한 도구도 없었고 전부 기본기였다. 규칙을 글로 깔아 두고 작게 나눠 맡기고 결과를 직접 검증하는 습관 아홉 가지를 정리했다.</description>
+      <guid isPermaLink="false">https://velog.io/@dev-hsl-960221/ai-micromanagement-works</guid>
+      <pubDate>Wed, 09 Dec 2026 02:16:07 +0000</pubDate>
     </item>
     <item>
       <title>🤖 설명서 챗봇 PoC를 만들고 평가 세트 48문항으로 채점했다</title>
@@ -169,20 +170,6 @@
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
-      <title>카카오테크 캠퍼스 4기 회고</title>
-      <link>https://velog.io/@hraverals/카카오테크-캠퍼스-4기-회고</link>
-      <description>본 블로그 내용은 지난 충남대학교 알고리즘 학술동아리 ANA 주간 세미나 발표 내용에 기반하여 작성했습니다. 발표 자료 중 일부분을 그대로 인용하여 블로그를 적어보도록 하겠습니다. 표지 상태부터 심상치 않은데, 동아리 세미나였던만큼 발표 자료는 가볍게 만든 점 감안하고...</description>
-      <guid isPermaLink="false">https://velog.io/@hraverals/카카오테크-캠퍼스-4기-회고</guid>
-      <pubDate>Sun, 29 Nov 2026 22:58:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>보강 잡다가 개발까지 하게 된 고1들 이야기,,,</title>
-      <link>https://velog.io/@axhn/보강-잡다가-개발까지-하게-된-고1들-이야기</link>
-      <description>학원을 다녀보면 항상 문제가 발생한다 보강을 꼭 잡아야 한다는 상황이 생긴다는 것. 이럴땐 아무 생각 없이 전화나 연락 등으로 일정을 잡긴 했다....</description>
-      <guid isPermaLink="false">https://velog.io/@axhn/보강-잡다가-개발까지-하게-된-고1들-이야기</guid>
-      <pubDate>Sat, 28 Nov 2026 22:40:10 +0000</pubDate>
-    </item>
-    <item>
       <title>방치된 노트북으로 홈 서버 구축하기 (2)</title>
       <link>https://velog.io/@jujini31/방치된-노트북으로-홈-서버-구축하기-2</link>
       <description>방치된 노트북으로 홈 서버 구축하기 (2)</description>
@@ -190,11 +177,24 @@
       <pubDate>Thu, 10 Dec 2026 06:31:53 +0000</pubDate>
     </item>
     <item>
-      <title>🔬 AI에게는 마이크로매니지먼트가 통한다</title>
-      <link>https://velog.io/@dev-hsl-960221/ai-micromanagement-works</link>
-      <description>동료가 AI 꿀팁을 물었는데 바로 답하지 못했다. 돌아보니 프롬프트 요령도 화려한 도구도 없었고 전부 기본기였다. 규칙을 글로 깔아 두고 작게 나눠 맡기고 결과를 직접 검증하는 습관 아홉 가지를 정리했다.</description>
-      <guid isPermaLink="false">https://velog.io/@dev-hsl-960221/ai-micromanagement-works</guid>
-      <pubDate>Wed, 09 Dec 2026 02:16:07 +0000</pubDate>
+      <title>홈서버 구축기: Ubuntu 설치부터 WireGuard 외부 SSH까지</title>
+      <link>https://velog.io/@dongmin_0204/홈서버-구축기-Ubuntu-설치부터-WireGuard-외부-SSH까지</link>
+      <description>설치 시작부터 외부 SSH 접속까지 약 1시간이 걸렸습니다! 공유기에서 개방한 포트는 UDP 51820 하나로 ssh 접속이 외부에서 됩니다:) thank you claude^^</description>
+      <guid isPermaLink="false">https://velog.io/@dongmin_0204/홈서버-구축기-Ubuntu-설치부터-WireGuard-외부-SSH까지</guid>
+      <pubDate>Sun, 13 Dec 2026 06:43:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>[LG CNS 6기] 최종 프로젝트 21일차 TIL / [멘토링 3회차] - 중간 발표</title>
+      <link>https://velog.io/@dfrake/LG-CNS-6기-최종-프로젝트-21일차-TIL-멘토링-3회차-중간-발표</link>
+      <guid isPermaLink="false">https://velog.io/@dfrake/LG-CNS-6기-최종-프로젝트-21일차-TIL-멘토링-3회차-중간-발표</guid>
+      <pubDate>Sun, 13 Dec 2026 06:43:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>이젠 아카데미 강남 카티아 8주차 정리</title>
+      <link>https://velog.io/@captain1/이젠-아카데미-강남-카티아-8주차-정리</link>
+      <description>이젠 아카데미 강남 카티아 8주차 정리 / Wafer Stage / Probe Card / POGO Ring / Test Head</description>
+      <guid isPermaLink="false">https://velog.io/@captain1/이젠-아카데미-강남-카티아-8주차-정리</guid>
+      <pubDate>Sun, 13 Dec 2026 06:43:16 +0000</pubDate>
     </item>
     <item>
       <title>Nginx로 확인한 프록시 캐시와 동시 요청 병합</title>
@@ -203,18 +203,18 @@
       <pubDate>Fri, 11 Dec 2026 08:19:18 +0000</pubDate>
     </item>
     <item>
-      <title>Claude가 짠 코드, Claude 혼자 리뷰해도 될까? — Claude·Codex·Gemini 3중 AI 코드 리뷰 실전기</title>
-      <link>https://velog.io/@m05214/claude-codex-gemini-ai-code-review</link>
-      <description>요약: 코드는 Claude가 짜고, 리뷰는 Claude·Codex·Gemini 세 모델이 합니다. 리뷰는 그대로 반영하지 않고, 지적마다 Claude가 맞는지 다시 검증한 뒤 반영합니다.제 주력 AI 에이전트는 Claude Code입니다. 회사에서 Max 계정을 지원해...</description>
-      <guid isPermaLink="false">https://velog.io/@m05214/claude-codex-gemini-ai-code-review</guid>
-      <pubDate>Fri, 11 Dec 2026 08:19:18 +0000</pubDate>
-    </item>
-    <item>
       <title>선착순 재고 시스템, 동시성 제어 방식 5가지를 같은 조건에서 비교해봤다</title>
       <link>https://velog.io/@hyeonsu/선착순-재고-시스템-동시성-제어-방식-5가지를-같은-조건에서-비교해봤다</link>
       <description>선착순 재고 차감은 동시성 문제의 대표적인 예시다.비관적 락, 낙관적 락, Redis 분산 락, 메시지 큐처럼 해결 방법도 이미 잘 알려져 있다.그런데 이 방식들이 같은 조건에서 실제로 얼마나 차이 나는지는 직접 재보기 전에는 알 수 없었다.같은 요구사항을 여러 방식으...</description>
       <guid isPermaLink="false">https://velog.io/@hyeonsu/선착순-재고-시스템-동시성-제어-방식-5가지를-같은-조건에서-비교해봤다</guid>
       <pubDate>Sat, 12 Dec 2026 08:34:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude가 짠 코드, Claude 혼자 리뷰해도 될까? — Claude·Codex·Gemini 3중 AI 코드 리뷰 실전기</title>
+      <link>https://velog.io/@m05214/claude-codex-gemini-ai-code-review</link>
+      <description>요약: 코드는 Claude가 짜고, 리뷰는 Claude·Codex·Gemini 세 모델이 합니다. 리뷰는 그대로 반영하지 않고, 지적마다 Claude가 맞는지 다시 검증한 뒤 반영합니다.제 주력 AI 에이전트는 Claude Code입니다. 회사에서 Max 계정을 지원해...</description>
+      <guid isPermaLink="false">https://velog.io/@m05214/claude-codex-gemini-ai-code-review</guid>
+      <pubDate>Fri, 11 Dec 2026 08:19:18 +0000</pubDate>
     </item>
   </channel>
 </rss>
