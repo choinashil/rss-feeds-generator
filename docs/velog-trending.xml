@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:54:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:08:27 +0000</lastBuildDate>
     <item>
       <title>서류 난사로 진짜 합격이 될까?</title>
       <link>https://velog.io/@moduggagi/서류-난사로-진짜-합격이-될까</link>
@@ -16,25 +16,18 @@
       <pubDate>Thu, 10 Dec 2026 06:31:53 +0000</pubDate>
     </item>
     <item>
-      <title>3000명한테 300만원 기부했습니다.</title>
-      <link>https://velog.io/@harudle/3000명한테-300만원-기부했습니다-jn6njk5k</link>
-      <description>내 텅장이 뭣이 중헌디! 그저 사용자가 써주면 그만이여!</description>
-      <guid isPermaLink="false">https://velog.io/@harudle/3000명한테-300만원-기부했습니다-jn6njk5k</guid>
-      <pubDate>Tue, 01 Dec 2026 07:29:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Velog, 글쓰기를 더 강력하게</title>
-      <link>https://velog.io/@0verfl0w767/Velog-글쓰기를-더-강력하게</link>
-      <description>Velog, Editor Plus 글쓰기를 더 강력하게</description>
-      <guid isPermaLink="false">https://velog.io/@0verfl0w767/Velog-글쓰기를-더-강력하게</guid>
-      <pubDate>Sat, 12 Dec 2026 08:34:11 +0000</pubDate>
-    </item>
-    <item>
       <title>[번역] AI가 개발 속도를 끌어올렸습니다. 접근성 테스트는 어떻게 따라갈까요?</title>
       <link>https://velog.io/@osohyun0224/ai-speed-accessibility-testing</link>
       <description>AI로 기획·디자인·개발은 빨라졌지만 QA와 테스트는 그 속도를 따라가지 못하고 있습니다. 접근성을 개선하는 팀은 AI 도입이 아니라 관행의 성숙도에서 달랐습니다. 발견·수정·기록 세 지점에 사람의 판단을 심는 방법을 소개합니다.</description>
       <guid isPermaLink="false">https://velog.io/@osohyun0224/ai-speed-accessibility-testing</guid>
       <pubDate>Thu, 03 Dec 2026 18:35:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026 연말 회고</title>
+      <link>https://velog.io/@hobin/2026-retrospective</link>
+      <description>항정살 보쌈 창업하려다 개발자가 됐다. 수술대 2번, 추방 2번, 서버 폭발, 이력서 난사, 3일 만의 퇴사까지. Hello world도 모르던 고졸의 2026년.</description>
+      <guid isPermaLink="false">https://velog.io/@hobin/2026-retrospective</guid>
+      <pubDate>Mon, 14 Dec 2026 06:54:31 +0000</pubDate>
     </item>
     <item>
       <title>(번역) 디자인 시스템은 기본적으로 빨라야 합니다</title>
@@ -51,18 +44,11 @@
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
-      <title>현대자동차 앱 공모전에서 떨어졌습니다....그치만 회고록은 써야지,, 🚗</title>
-      <link>https://velog.io/@songyeonji_/현대자동차-앱-공모전에서-떨어졌습니다....그치만-회고록은-써야지</link>
-      <description>새로운 프로젝트는 언제나 저를 설레게 합니다.새로운 기술, 새로운 사람들, 새로운 서비스.아직 작성하지 않은 코드는 버그도 없고, 아직 시작하지 않은 프로젝트는 뭐든 성공할 것 같습니다.문제는 그 이후입니다.&amp;lt;span style="border-width: 0 0 ...</description>
-      <guid isPermaLink="false">https://velog.io/@songyeonji_/현대자동차-앱-공모전에서-떨어졌습니다....그치만-회고록은-써야지</guid>
-      <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>영수증사진기가 100만원? 3만원에 만들기</title>
-      <link>https://velog.io/@jisung719/영수증사진기가-100만원-3만원에-만들기</link>
-      <description>동아리 부스나 모임에서 영수증 사진기가 있으면 좋겠다고 생각했다.. 잘못 봤나? 뭔 영수증 프린터가 100만 원이나 하는 거지? 그냥 저렴하게 직접 만들자!</description>
-      <guid isPermaLink="false">https://velog.io/@jisung719/영수증사진기가-100만원-3만원에-만들기</guid>
-      <pubDate>Sat, 12 Dec 2026 08:34:11 +0000</pubDate>
+      <title>크롬 스크린타임, What</title>
+      <link>https://velog.io/@hxm2n/크롬-스크린타임-What</link>
+      <description>다들 하루에 브라우저를 얼마나 사용하시나요? 저는 브라우저를 하루 평균 4시간 넘게 씁니다. 길게는 6시간까지 사용하는데, 방문 기록을 봐도 그 시간을 어느 사이트에서 보냈는지 알기 어려웠습니다. 스마트폰에서 앱별 사용 시간을 보듯, 브라우저에서도 어떤 사이트를 얼...</description>
+      <guid isPermaLink="false">https://velog.io/@hxm2n/크롬-스크린타임-What</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
       <title>자바를 다시 공부해보아요 (JVM)</title>
@@ -72,32 +58,25 @@
       <pubDate>Fri, 04 Dec 2026 23:38:16 +0000</pubDate>
     </item>
     <item>
+      <title>영수증사진기가 100만원? 3만원에 만들기</title>
+      <link>https://velog.io/@jisung719/영수증사진기가-100만원-3만원에-만들기</link>
+      <description>동아리 부스나 모임에서 영수증 사진기가 있으면 좋겠다고 생각했다.. 잘못 봤나? 뭔 영수증 프린터가 100만 원이나 하는 거지? 그냥 저렴하게 직접 만들자!</description>
+      <guid isPermaLink="false">https://velog.io/@jisung719/영수증사진기가-100만원-3만원에-만들기</guid>
+      <pubDate>Sat, 12 Dec 2026 08:34:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>현대자동차 앱 공모전에서 떨어졌습니다....그치만 회고록은 써야지,, 🚗</title>
+      <link>https://velog.io/@songyeonji_/현대자동차-앱-공모전에서-떨어졌습니다....그치만-회고록은-써야지</link>
+      <description>새로운 프로젝트는 언제나 저를 설레게 합니다.새로운 기술, 새로운 사람들, 새로운 서비스.아직 작성하지 않은 코드는 버그도 없고, 아직 시작하지 않은 프로젝트는 뭐든 성공할 것 같습니다.문제는 그 이후입니다.&amp;lt;span style="border-width: 0 0 ...</description>
+      <guid isPermaLink="false">https://velog.io/@songyeonji_/현대자동차-앱-공모전에서-떨어졌습니다....그치만-회고록은-써야지</guid>
+      <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
+    </item>
+    <item>
       <title>사용자의 84%는 어디서 떠났을까</title>
       <link>https://velog.io/@vlmbuyd/사용자의-84는-어디서-떠났을까</link>
       <description>EP.4 퍼널 분석과 가설 검증 사이클을 통한 첫 사용 경험 개선</description>
       <guid isPermaLink="false">https://velog.io/@vlmbuyd/사용자의-84는-어디서-떠났을까</guid>
       <pubDate>Sun, 06 Dec 2026 23:03:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>SKALA 스칼라 5기 모집 일정·지원 자격·채용 연계 총정리</title>
-      <link>https://velog.io/@greenleaf0001/SKALA-스칼라-5기-모집-일정지원-자격채용-연계-총정리-62imv9bt</link>
-      <description>비전공자의 AI·AX 취업 리서치 02 | 2026.12.01 SKALA 5기 지원 준비와 역대 모집 정보 분석 스칼라 알아보시는 분들, 혹시 판교에서도 장학금을 월 150만 원까지 받을 수 있다고 알고 계셨나요?</description>
-      <guid isPermaLink="false">https://velog.io/@greenleaf0001/SKALA-스칼라-5기-모집-일정지원-자격채용-연계-총정리-62imv9bt</guid>
-      <pubDate>Wed, 02 Dec 2026 14:17:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>버튼의 가격과 계산한 가격이 달랐다: 트레이딩 주문 UI에서 찾은 위험한 동작 5가지</title>
-      <link>https://velog.io/@bonguynvan/버튼의-가격과-계산한-가격이-달랐다-트레이딩-주문-UI에서-찾은-위험한-동작-5가지</link>
-      <description>트레이딩 화면의 주문 UI를 브로커의 하루처럼 써 보면서 찾은 문제와 고친 방법을 정리했습니다. 다섯 가지 모두 차트는 멀쩡하게 그려지는데 돈이 걸리면 위험한 동작이었습니다.</description>
-      <guid isPermaLink="false">https://velog.io/@bonguynvan/버튼의-가격과-계산한-가격이-달랐다-트레이딩-주문-UI에서-찾은-위험한-동작-5가지</guid>
-      <pubDate>Wed, 02 Dec 2026 14:17:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026 연말 회고</title>
-      <link>https://velog.io/@hobin/2026-retrospective</link>
-      <description>항정살 보쌈 창업하려다 개발자가 됐다. 수술대 2번, 추방 2번, 서버 폭발, 이력서 난사, 3일 만의 퇴사까지. Hello world도 모르던 고졸의 2026년.</description>
-      <guid isPermaLink="false">https://velog.io/@hobin/2026-retrospective</guid>
-      <pubDate>Mon, 14 Dec 2026 06:54:31 +0000</pubDate>
     </item>
     <item>
       <title>2027년 심플 달력 무료 공유 (굿노트 · 인쇄용 PDF)</title>
@@ -107,17 +86,11 @@
       <pubDate>Sat, 05 Dec 2026 22:54:52 +0000</pubDate>
     </item>
     <item>
-      <title>출근길 지하철에서 마주한 메인페이지 로딩 성능 개선기 [4]</title>
-      <link>https://velog.io/@yereong/출근길-지하철에서-마주한-메인페이지-로딩-성능-개선기-4</link>
-      <description>메인페이지 로딩 성능 개선기 마지막 편이네요!! 첫 개선 작업을 시작했을 때 10.6초였던 LCP를 어디까지 줄였을지 맞춰보세요~!!</description>
-      <guid isPermaLink="false">https://velog.io/@yereong/출근길-지하철에서-마주한-메인페이지-로딩-성능-개선기-4</guid>
-      <pubDate>Tue, 01 Dec 2026 07:29:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>어질러진 생각들을 정리하기 [2026 1년 회고]</title>
-      <link>https://velog.io/@gms72901217/어질러진-생각들을-정리하기-2026-1년-회고</link>
-      <guid isPermaLink="false">https://velog.io/@gms72901217/어질러진-생각들을-정리하기-2026-1년-회고</guid>
-      <pubDate>Mon, 14 Dec 2026 06:54:31 +0000</pubDate>
+      <title>마이스터고 학생이 본 AI 시대의 개발자</title>
+      <link>https://velog.io/@justcallmelight_/AI-시대의-개발자</link>
+      <description>최근 AI가 발전하면서 개발자라는 직업이 사라질 것이라는 이야기를 정말 많이 접하게 돼요. AI가 코드를 짜주고, 터미널을 조작하고, 오류를 해결하고, 이제는 컴퓨터를 직접 조작하거나 하나의 서비스를 처음부터 만들어 주기도 하니까요. 저는 현재 미림마이스</description>
+      <guid isPermaLink="false">https://velog.io/@justcallmelight_/AI-시대의-개발자</guid>
+      <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
       <title>Spring Boot와 Spring Framework의 두 곳에서 PR을 머지 받았다. 나도 이제 Contributor !!</title>
@@ -127,13 +100,6 @@
       <pubDate>Wed, 02 Dec 2026 14:17:06 +0000</pubDate>
     </item>
     <item>
-      <title>띠링고 기획기 : 15년 된 문자 서비스를 혼자 다시 만들기</title>
-      <link>https://velog.io/@okko8522/띠링고-기획기-15년-된-문자-서비스를-혼자-다시-만들기</link>
-      <description>15년 된 아버지의 문자 서비스를 개발자 혼자 처음부터 다시 만들었어요. 띠링고 기획 의도부터 Next.js · NestJS 스택, 여섯 번 낸 인증 서류까지 훑는 0편.</description>
-      <guid isPermaLink="false">https://velog.io/@okko8522/띠링고-기획기-15년-된-문자-서비스를-혼자-다시-만들기</guid>
-      <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
-    </item>
-    <item>
       <title>첫 프로젝트가 끝났다. 나는 좋은 PM이었을까</title>
       <link>https://velog.io/@gkswltjr0725/첫-프로젝트가-끝났다.-나는-좋은-PM이었을까</link>
       <description>지난 글의 마지막에는 이런 이야기를 남겼다. &gt; 다음에 쉐프에 관한 글을 쓸 때는 완성된 서비스를 소개할 수 있으면 좋겠다. 그때는 지금 어렵게 느끼는 것들을 얼마나 자연스럽게 설명할 수 있을지도 궁금하다. 그리고 드디어 쉐프가 학교 서버에 배포되었다. 다른 학우들...</description>
@@ -141,18 +107,17 @@
       <pubDate>Fri, 04 Dec 2026 23:38:16 +0000</pubDate>
     </item>
     <item>
-      <title>마이스터고 학생이 본 AI 시대의 개발자</title>
-      <link>https://velog.io/@justcallmelight_/AI-시대의-개발자</link>
-      <description>최근 AI가 발전하면서 개발자라는 직업이 사라질 것이라는 이야기를 정말 많이 접하게 돼요. AI가 코드를 짜주고, 터미널을 조작하고, 오류를 해결하고, 이제는 컴퓨터를 직접 조작하거나 하나의 서비스를 처음부터 만들어 주기도 하니까요. 저는 현재 미림마이스</description>
-      <guid isPermaLink="false">https://velog.io/@justcallmelight_/AI-시대의-개발자</guid>
+      <title>띠링고 기획기 : 15년 된 문자 서비스를 혼자 다시 만들기</title>
+      <link>https://velog.io/@okko8522/띠링고-기획기-15년-된-문자-서비스를-혼자-다시-만들기</link>
+      <description>15년 된 아버지의 문자 서비스를 개발자 혼자 처음부터 다시 만들었어요. 띠링고 기획 의도부터 Next.js · NestJS 스택, 여섯 번 낸 인증 서류까지 훑는 0편.</description>
+      <guid isPermaLink="false">https://velog.io/@okko8522/띠링고-기획기-15년-된-문자-서비스를-혼자-다시-만들기</guid>
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
-      <title>오픈소스 기여에 미친사람 찾습니다</title>
-      <link>https://velog.io/@ehddms0517/오픈소스-기여에-미친사람</link>
-      <description>잠들어 있던 서비스를 부활시켜보겠읍니다.</description>
-      <guid isPermaLink="false">https://velog.io/@ehddms0517/오픈소스-기여에-미친사람</guid>
-      <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
+      <title>어질러진 생각들을 정리하기 [2026 1년 회고]</title>
+      <link>https://velog.io/@gms72901217/어질러진-생각들을-정리하기-2026-1년-회고</link>
+      <guid isPermaLink="false">https://velog.io/@gms72901217/어질러진-생각들을-정리하기-2026-1년-회고</guid>
+      <pubDate>Mon, 14 Dec 2026 06:54:31 +0000</pubDate>
     </item>
     <item>
       <title>뿌링클 하나로 시작한 토이 프로젝트, 클린 코드 스킬로 프로덕트로 만들기</title>
@@ -162,11 +127,18 @@
       <pubDate>Wed, 09 Dec 2026 02:16:07 +0000</pubDate>
     </item>
     <item>
-      <title>방치된 노트북으로 홈 서버 구축하기 (2)</title>
-      <link>https://velog.io/@jujini31/방치된-노트북으로-홈-서버-구축하기-2</link>
-      <description>방치된 노트북으로 홈 서버 구축하기 (2)</description>
-      <guid isPermaLink="false">https://velog.io/@jujini31/방치된-노트북으로-홈-서버-구축하기-2</guid>
-      <pubDate>Thu, 10 Dec 2026 06:31:53 +0000</pubDate>
+      <title>오픈소스 기여에 미친사람 찾습니다</title>
+      <link>https://velog.io/@ehddms0517/오픈소스-기여에-미친사람</link>
+      <description>잠들어 있던 서비스를 부활시켜보겠읍니다.</description>
+      <guid isPermaLink="false">https://velog.io/@ehddms0517/오픈소스-기여에-미친사람</guid>
+      <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>GitHub 쓰시는 분들! 고1이 개발자를 위한 연말 결산 서비스를 만들어 봤습니다.</title>
+      <link>https://velog.io/@justcallmelight_/regit</link>
+      <description>Spotify Wrapped처럼 개발자도 자신의 한 해를 돌아볼 수 있다면? GitHub 활동 기록부터 나만의 개발자 Identity까지, 개발자를 위한 연말 결산 서비스 re:git.을 만들었습니다.</description>
+      <guid isPermaLink="false">https://velog.io/@justcallmelight_/regit</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
       <title>🔬 AI에게는 마이크로매니지먼트가 통한다</title>
@@ -176,13 +148,6 @@
       <pubDate>Wed, 09 Dec 2026 02:16:07 +0000</pubDate>
     </item>
     <item>
-      <title>🤖 설명서 챗봇 PoC를 만들고 평가 세트 48문항으로 채점했다</title>
-      <link>https://velog.io/@dev-hsl-960221/faq-chatbot-poc-eval-set</link>
-      <description>FAQ가 있는데도 같은 문의가 반복됐다. FAQ 챗봇을 PoC로 만들면서 API보다 평가 세트를 먼저 만들었고 48문항으로 일곱 번 채점한 과정을 정리했다.</description>
-      <guid isPermaLink="false">https://velog.io/@dev-hsl-960221/faq-chatbot-poc-eval-set</guid>
-      <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
-    </item>
-    <item>
       <title>홈서버 구축기: Ubuntu 설치부터 WireGuard 외부 SSH까지</title>
       <link>https://velog.io/@dongmin_0204/홈서버-구축기-Ubuntu-설치부터-WireGuard-외부-SSH까지</link>
       <description>설치 시작부터 외부 SSH 접속까지 약 1시간이 걸렸습니다! 공유기에서 개방한 포트는 UDP 51820 하나로 ssh 접속이 외부에서 됩니다:) thank you claude^^</description>
@@ -190,16 +155,32 @@
       <pubDate>Sun, 13 Dec 2026 06:43:16 +0000</pubDate>
     </item>
     <item>
-      <title>Nginx로 확인한 프록시 캐시와 동시 요청 병합</title>
-      <link>https://velog.io/@holim8/Nginx로-확인한-프록시-캐시와-동시-요청-병합</link>
-      <guid isPermaLink="false">https://velog.io/@holim8/Nginx로-확인한-프록시-캐시와-동시-요청-병합</guid>
-      <pubDate>Fri, 11 Dec 2026 08:19:18 +0000</pubDate>
+      <title>🤖 설명서 챗봇 PoC를 만들고 평가 세트 48문항으로 채점했다</title>
+      <link>https://velog.io/@dev-hsl-960221/faq-chatbot-poc-eval-set</link>
+      <description>FAQ가 있는데도 같은 문의가 반복됐다. FAQ 챗봇을 PoC로 만들면서 API보다 평가 세트를 먼저 만들었고 48문항으로 일곱 번 채점한 과정을 정리했다.</description>
+      <guid isPermaLink="false">https://velog.io/@dev-hsl-960221/faq-chatbot-poc-eval-set</guid>
+      <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
-      <title>막화장실의 터치</title>
-      <link>https://velog.io/@makjuyeong/막화장실의-터치</link>
-      <guid isPermaLink="false">https://velog.io/@makjuyeong/막화장실의-터치</guid>
-      <pubDate>Mon, 14 Dec 2026 06:54:31 +0000</pubDate>
+      <title>[기획] 사진이 올라왔는데, 왜 받아가지 않았을까?</title>
+      <link>https://velog.io/@ssssok/기획-사진이-올라왔는데-왜-받아가지-않았을까</link>
+      <description>안녕하세요! 쏙 팀장 마이찬입니다!오늘은 저희가 사진 정리 기능을 도입하게 된 배경부터 어떻게 했고 어떻게 발전이 될 예정인지 이야기 해보려고 합니다.지난 글에서는 앱을 도입하게 된 이야기를 했었는데요, 사람들이 다시 저희 서비스에 새 사진 알림을 받고 돌아온 순간을 ...</description>
+      <guid isPermaLink="false">https://velog.io/@ssssok/기획-사진이-올라왔는데-왜-받아가지-않았을까</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026 회고</title>
+      <link>https://velog.io/@soheelog/2026-회고-fh6cpych</link>
+      <description>2026년도 2주 남았다. 마침 일도 없고 오랜만에 글도 쓸겸 회고를 시작한다.올초에 개발자로 취업에 성공하고 걱정과 설렘으로 한 해를 시작했는데, 팀원들이 모두 다정하고 똑똑하신 덕분에 행복한 하루하루를 보낼 수 있었다.입사 후 WCS 프로젝트를 맡게 되었는데PLC,...</description>
+      <guid isPermaLink="false">https://velog.io/@soheelog/2026-회고-fh6cpych</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>프론트엔드 에러 핸들링</title>
+      <link>https://velog.io/@so356hot/프론트엔드-에러-핸들링</link>
+      <description>1. 에러란? 지난 포스트에서는 브라우저 호환성 사고에 대해 알아보았다. 사고에 대응하기 위해서는 브라우저에서 발생하는 에러들을 잘 수집하는 게 중요하다고 생각해 이번에는 브라우저에서 에러 핸들링을 어떻게 할 수 있는지 알아보려고 한다. 1-1. 오류와 예외 오류...</description>
+      <guid isPermaLink="false">https://velog.io/@so356hot/프론트엔드-에러-핸들링</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
       <title>Claude가 짠 코드, Claude 혼자 리뷰해도 될까? — Claude·Codex·Gemini 3중 AI 코드 리뷰 실전기</title>
@@ -209,11 +190,32 @@
       <pubDate>Fri, 11 Dec 2026 08:19:18 +0000</pubDate>
     </item>
     <item>
-      <title>[Rookies 개발 6기] SK 쉴더스 1회차 멘토링 - AI 영상관제 솔루션 개발 방향 및 GStreamer POC</title>
-      <link>https://velog.io/@imjiwookim/Rookies-개발-6기-SK-쉴더스-멘토링-AI-영상관제-솔루션-개발-방향-및-GStreamer-POC</link>
-      <description>Rookies 개발 6기 팀 프로젝트를 진행하기에 앞서, SK 쉴더스 멘토링을 통해 영상분석 시스템의 전체적인 구조를 이해하고 프로젝트 주제를 구체화하는 시간을 가졌다.이번 멘토링에서는 영상분석 파이프라인의 구조에 대한 설명을 듣고, 주제 후보에 대한 검토 및 피드백을...</description>
-      <guid isPermaLink="false">https://velog.io/@imjiwookim/Rookies-개발-6기-SK-쉴더스-멘토링-AI-영상관제-솔루션-개발-방향-및-GStreamer-POC</guid>
-      <pubDate>Mon, 14 Dec 2026 06:54:31 +0000</pubDate>
+      <title>[로컬 LLM] 나만의 첫 워크스테이션 만들기 (2) - 전기세 다이어트와 WOL</title>
+      <link>https://velog.io/@ch02/로컬-LLM-나만의-첫-워크스테이션-만들기-2-전기세-다이어트와-WOL</link>
+      <description>이전 글에서 X299 + i9-10920X + DDR4 128GB + RX 7900 XTX 조합으로 로컬 AI용 홈랩 본체를 조립했습니다. 막상 세팅을 마치고 집에서 서버처럼 굴려보려 하니 곧바로 현실적인 벽에 부딪혔습니다. 유휴 소비전력이었습니다.아무것도 돌리지 않고...</description>
+      <guid isPermaLink="false">https://velog.io/@ch02/로컬-LLM-나만의-첫-워크스테이션-만들기-2-전기세-다이어트와-WOL</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>[해킹 소설] 0.75달러의 뻐꾸기 - 1화. 1,040원의 오차 (AWS · eBPF)</title>
+      <link>https://velog.io/@heavyuser73/hacking-novel-cuckoo-75-cents-ep01</link>
+      <description>판교 개발자가 망 분리된 AWS 스테이징에서 발견한 0.75달러(1,040원)의 오차. eBPF와 패킷 추적으로 파헤친 양자내성암호 공급망 백도어의 비밀을 그린 2026년 현대 해킹 단편 소설 《0.75달러의 뻐꾸기》 1화입니다.</description>
+      <guid isPermaLink="false">https://velog.io/@heavyuser73/hacking-novel-cuckoo-75-cents-ep01</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kotlin Contributor, 오픈소스 3번째 기여</title>
+      <link>https://velog.io/@stdiodh/Kotlin-Contributor오픈소스-3번째-기여</link>
+      <description>주력으로 쓰던 언어의 컨트리뷰터가 되기까지..</description>
+      <guid isPermaLink="false">https://velog.io/@stdiodh/Kotlin-Contributor오픈소스-3번째-기여</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>클로드 코드 코덱스 같이 쓰는 법 총정리: 플러그인 설치부터 교차 리뷰·AGENTS.md까지 (2026)</title>
+      <link>https://velog.io/@bsy/클로드-코드-코덱스-같이-쓰는-법</link>
+      <description>클로드 코드(Claude Code)와 코덱스(Codex)를 같이 쓰는 법을 공식 문서 기준으로 정리했습니다. Codex 플러그인 설치, /codex:review 교차 리뷰, AGENTS.md 규칙 공유, 역할 분담과 주의사항까지 한 번에 확인하세요.</description>
+      <guid isPermaLink="false">https://velog.io/@bsy/클로드-코드-코덱스-같이-쓰는-법</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
