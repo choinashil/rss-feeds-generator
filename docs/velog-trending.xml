@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:08:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:51:12 +0000</lastBuildDate>
     <item>
       <title>서류 난사로 진짜 합격이 될까?</title>
       <link>https://velog.io/@moduggagi/서류-난사로-진짜-합격이-될까</link>
@@ -37,6 +37,13 @@
       <pubDate>Mon, 14 Dec 2026 06:54:31 +0000</pubDate>
     </item>
     <item>
+      <title>[번역] 새로운 병목</title>
+      <link>https://velog.io/@osohyun0224/the-new-bottleneck</link>
+      <description>AI 코딩 도구의 도입으로 개인의 생산성은 높아졌지만, 조직의 개발 속도는 여전히 제자리일 수 있습니다. AI 시대에 맞춰 조직의 일하는 방식을 어떻게 재설계해야 할지 살펴봅니다.</description>
+      <guid isPermaLink="false">https://velog.io/@osohyun0224/the-new-bottleneck</guid>
+      <pubDate>Wed, 16 Dec 2026 07:51:12 +0000</pubDate>
+    </item>
+    <item>
       <title>졸업이 코앞이네????????</title>
       <link>https://velog.io/@x0gus/졸업이-코앞이네</link>
       <description>학교에 가진 추억을 친구들과 볼수있는 다이어리로</description>
@@ -44,11 +51,11 @@
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
-      <title>크롬 스크린타임, What</title>
-      <link>https://velog.io/@hxm2n/크롬-스크린타임-What</link>
-      <description>다들 하루에 브라우저를 얼마나 사용하시나요? 저는 브라우저를 하루 평균 4시간 넘게 씁니다. 길게는 6시간까지 사용하는데, 방문 기록을 봐도 그 시간을 어느 사이트에서 보냈는지 알기 어려웠습니다. 스마트폰에서 앱별 사용 시간을 보듯, 브라우저에서도 어떤 사이트를 얼...</description>
-      <guid isPermaLink="false">https://velog.io/@hxm2n/크롬-스크린타임-What</guid>
-      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
+      <title>손흥민이랑 람보르기니가 싸우면 누가 이길까</title>
+      <link>https://velog.io/@ubin_ing/yatchawiki</link>
+      <description>👇 웹사이트로 직접 배틀해볼 수 있어요 : https://yatcha.kro.kr</description>
+      <guid isPermaLink="false">https://velog.io/@ubin_ing/yatchawiki</guid>
+      <pubDate>Wed, 16 Dec 2026 07:51:12 +0000</pubDate>
     </item>
     <item>
       <title>자바를 다시 공부해보아요 (JVM)</title>
@@ -72,11 +79,11 @@
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
-      <title>사용자의 84%는 어디서 떠났을까</title>
-      <link>https://velog.io/@vlmbuyd/사용자의-84는-어디서-떠났을까</link>
-      <description>EP.4 퍼널 분석과 가설 검증 사이클을 통한 첫 사용 경험 개선</description>
-      <guid isPermaLink="false">https://velog.io/@vlmbuyd/사용자의-84는-어디서-떠났을까</guid>
-      <pubDate>Sun, 06 Dec 2026 23:03:34 +0000</pubDate>
+      <title>크롬 스크린타임, What</title>
+      <link>https://velog.io/@hxm2n/크롬-스크린타임-What</link>
+      <description>다들 하루에 브라우저를 얼마나 사용하시나요? 저는 브라우저를 하루 평균 4시간 넘게 씁니다. 길게는 6시간까지 사용하는데, 방문 기록을 봐도 그 시간을 어느 사이트에서 보냈는지 알기 어려웠습니다. 스마트폰에서 앱별 사용 시간을 보듯, 브라우저에서도 어떤 사이트를 얼...</description>
+      <guid isPermaLink="false">https://velog.io/@hxm2n/크롬-스크린타임-What</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
       <title>2027년 심플 달력 무료 공유 (굿노트 · 인쇄용 PDF)</title>
@@ -86,18 +93,18 @@
       <pubDate>Sat, 05 Dec 2026 22:54:52 +0000</pubDate>
     </item>
     <item>
+      <title>사용자의 84%는 어디서 떠났을까</title>
+      <link>https://velog.io/@vlmbuyd/사용자의-84는-어디서-떠났을까</link>
+      <description>EP.4 퍼널 분석과 가설 검증 사이클을 통한 첫 사용 경험 개선</description>
+      <guid isPermaLink="false">https://velog.io/@vlmbuyd/사용자의-84는-어디서-떠났을까</guid>
+      <pubDate>Sun, 06 Dec 2026 23:03:34 +0000</pubDate>
+    </item>
+    <item>
       <title>마이스터고 학생이 본 AI 시대의 개발자</title>
       <link>https://velog.io/@justcallmelight_/AI-시대의-개발자</link>
       <description>최근 AI가 발전하면서 개발자라는 직업이 사라질 것이라는 이야기를 정말 많이 접하게 돼요. AI가 코드를 짜주고, 터미널을 조작하고, 오류를 해결하고, 이제는 컴퓨터를 직접 조작하거나 하나의 서비스를 처음부터 만들어 주기도 하니까요. 저는 현재 미림마이스</description>
       <guid isPermaLink="false">https://velog.io/@justcallmelight_/AI-시대의-개발자</guid>
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Spring Boot와 Spring Framework의 두 곳에서 PR을 머지 받았다. 나도 이제 Contributor !!</title>
-      <link>https://velog.io/@stdiodh/Spring-Boot와-Spring-Framework의-두-곳에서-PR을-머지-받았다.-나도-이제-Contributor</link>
-      <description>2년 째, 백엔드를 공부하는 주니어 개발자의 오픈소스 기여과정</description>
-      <guid isPermaLink="false">https://velog.io/@stdiodh/Spring-Boot와-Spring-Framework의-두-곳에서-PR을-머지-받았다.-나도-이제-Contributor</guid>
-      <pubDate>Wed, 02 Dec 2026 14:17:06 +0000</pubDate>
     </item>
     <item>
       <title>첫 프로젝트가 끝났다. 나는 좋은 PM이었을까</title>
@@ -134,25 +141,18 @@
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
-      <title>GitHub 쓰시는 분들! 고1이 개발자를 위한 연말 결산 서비스를 만들어 봤습니다.</title>
-      <link>https://velog.io/@justcallmelight_/regit</link>
-      <description>Spotify Wrapped처럼 개발자도 자신의 한 해를 돌아볼 수 있다면? GitHub 활동 기록부터 나만의 개발자 Identity까지, 개발자를 위한 연말 결산 서비스 re:git.을 만들었습니다.</description>
-      <guid isPermaLink="false">https://velog.io/@justcallmelight_/regit</guid>
-      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>🔬 AI에게는 마이크로매니지먼트가 통한다</title>
-      <link>https://velog.io/@dev-hsl-960221/ai-micromanagement-works</link>
-      <description>동료가 AI 꿀팁을 물었는데 바로 답하지 못했다. 돌아보니 프롬프트 요령도 화려한 도구도 없었고 전부 기본기였다. 규칙을 글로 깔아 두고 작게 나눠 맡기고 결과를 직접 검증하는 습관 아홉 가지를 정리했다.</description>
-      <guid isPermaLink="false">https://velog.io/@dev-hsl-960221/ai-micromanagement-works</guid>
-      <pubDate>Wed, 09 Dec 2026 02:16:07 +0000</pubDate>
-    </item>
-    <item>
       <title>홈서버 구축기: Ubuntu 설치부터 WireGuard 외부 SSH까지</title>
       <link>https://velog.io/@dongmin_0204/홈서버-구축기-Ubuntu-설치부터-WireGuard-외부-SSH까지</link>
       <description>설치 시작부터 외부 SSH 접속까지 약 1시간이 걸렸습니다! 공유기에서 개방한 포트는 UDP 51820 하나로 ssh 접속이 외부에서 됩니다:) thank you claude^^</description>
       <guid isPermaLink="false">https://velog.io/@dongmin_0204/홈서버-구축기-Ubuntu-설치부터-WireGuard-외부-SSH까지</guid>
       <pubDate>Sun, 13 Dec 2026 06:43:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>GitHub 쓰시는 분들! 개발자를 위한 연말 결산 서비스를 만들어 봤습니다.</title>
+      <link>https://velog.io/@justcallmelight_/regit</link>
+      <description>Spotify Wrapped처럼 개발자도 자신의 한 해를 돌아볼 수 있다면? GitHub 활동 기록부터 나만의 개발자 Identity까지, 개발자를 위한 연말 결산 서비스 re:git.을 만들었습니다.</description>
+      <guid isPermaLink="false">https://velog.io/@justcallmelight_/regit</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
       <title>🤖 설명서 챗봇 PoC를 만들고 평가 세트 48문항으로 채점했다</title>
@@ -162,11 +162,10 @@
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
-      <title>[기획] 사진이 올라왔는데, 왜 받아가지 않았을까?</title>
-      <link>https://velog.io/@ssssok/기획-사진이-올라왔는데-왜-받아가지-않았을까</link>
-      <description>안녕하세요! 쏙 팀장 마이찬입니다!오늘은 저희가 사진 정리 기능을 도입하게 된 배경부터 어떻게 했고 어떻게 발전이 될 예정인지 이야기 해보려고 합니다.지난 글에서는 앱을 도입하게 된 이야기를 했었는데요, 사람들이 다시 저희 서비스에 새 사진 알림을 받고 돌아온 순간을 ...</description>
-      <guid isPermaLink="false">https://velog.io/@ssssok/기획-사진이-올라왔는데-왜-받아가지-않았을까</guid>
-      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
+      <title>엔비디아, 아마존·메타에 'AI 칩 1년 외상'…수백억 달러 파격 결제 조건 내건 이유</title>
+      <link>https://velog.io/@bbzjun/엔비디아-아마존메타에-ai-칩-1년-외상수백억-달러-파격-결제-조건-내건-이유-2026-12-15</link>
+      <guid isPermaLink="false">https://velog.io/@bbzjun/엔비디아-아마존메타에-ai-칩-1년-외상수백억-달러-파격-결제-조건-내건-이유-2026-12-15</guid>
+      <pubDate>Wed, 16 Dec 2026 07:51:12 +0000</pubDate>
     </item>
     <item>
       <title>2026 회고</title>
@@ -176,10 +175,10 @@
       <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
-      <title>프론트엔드 에러 핸들링</title>
-      <link>https://velog.io/@so356hot/프론트엔드-에러-핸들링</link>
-      <description>1. 에러란? 지난 포스트에서는 브라우저 호환성 사고에 대해 알아보았다. 사고에 대응하기 위해서는 브라우저에서 발생하는 에러들을 잘 수집하는 게 중요하다고 생각해 이번에는 브라우저에서 에러 핸들링을 어떻게 할 수 있는지 알아보려고 한다. 1-1. 오류와 예외 오류...</description>
-      <guid isPermaLink="false">https://velog.io/@so356hot/프론트엔드-에러-핸들링</guid>
+      <title>[기획] 사진이 올라왔는데, 왜 받아가지 않았을까?</title>
+      <link>https://velog.io/@ssssok/기획-사진이-올라왔는데-왜-받아가지-않았을까</link>
+      <description>안녕하세요! 쏙 팀장 마이찬입니다!오늘은 저희가 사진 정리 기능을 도입하게 된 배경부터 어떻게 했고 어떻게 발전이 될 예정인지 이야기 해보려고 합니다.지난 글에서는 앱을 도입하게 된 이야기를 했었는데요, 사람들이 다시 저희 서비스에 새 사진 알림을 받고 돌아온 순간을 ...</description>
+      <guid isPermaLink="false">https://velog.io/@ssssok/기획-사진이-올라왔는데-왜-받아가지-않았을까</guid>
       <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
@@ -188,6 +187,13 @@
       <description>요약: 코드는 Claude가 짜고, 리뷰는 Claude·Codex·Gemini 세 모델이 합니다. 리뷰는 그대로 반영하지 않고, 지적마다 Claude가 맞는지 다시 검증한 뒤 반영합니다.제 주력 AI 에이전트는 Claude Code입니다. 회사에서 Max 계정을 지원해...</description>
       <guid isPermaLink="false">https://velog.io/@m05214/claude-codex-gemini-ai-code-review</guid>
       <pubDate>Fri, 11 Dec 2026 08:19:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>프론트엔드 에러 핸들링</title>
+      <link>https://velog.io/@so356hot/프론트엔드-에러-핸들링</link>
+      <description>1. 에러란? 지난 포스트에서는 브라우저 호환성 사고에 대해 알아보았다. 사고에 대응하기 위해서는 브라우저에서 발생하는 에러들을 잘 수집하는 게 중요하다고 생각해 이번에는 브라우저에서 에러 핸들링을 어떻게 할 수 있는지 알아보려고 한다. 1-1. 오류와 예외 오류...</description>
+      <guid isPermaLink="false">https://velog.io/@so356hot/프론트엔드-에러-핸들링</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
       <title>[로컬 LLM] 나만의 첫 워크스테이션 만들기 (2) - 전기세 다이어트와 WOL</title>
@@ -208,13 +214,6 @@
       <link>https://velog.io/@stdiodh/Kotlin-Contributor오픈소스-3번째-기여</link>
       <description>주력으로 쓰던 언어의 컨트리뷰터가 되기까지..</description>
       <guid isPermaLink="false">https://velog.io/@stdiodh/Kotlin-Contributor오픈소스-3번째-기여</guid>
-      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>클로드 코드 코덱스 같이 쓰는 법 총정리: 플러그인 설치부터 교차 리뷰·AGENTS.md까지 (2026)</title>
-      <link>https://velog.io/@bsy/클로드-코드-코덱스-같이-쓰는-법</link>
-      <description>클로드 코드(Claude Code)와 코덱스(Codex)를 같이 쓰는 법을 공식 문서 기준으로 정리했습니다. Codex 플러그인 설치, /codex:review 교차 리뷰, AGENTS.md 규칙 공유, 역할 분담과 주의사항까지 한 번에 확인하세요.</description>
-      <guid isPermaLink="false">https://velog.io/@bsy/클로드-코드-코덱스-같이-쓰는-법</guid>
       <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
   </channel>
