@@ -7,20 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:51:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:19:14 +0000</lastBuildDate>
     <item>
       <title>서류 난사로 진짜 합격이 될까?</title>
       <link>https://velog.io/@moduggagi/서류-난사로-진짜-합격이-될까</link>
       <description>아직도 채용공고 노션으로 관리하는 사람????? 🫪🫪</description>
       <guid isPermaLink="false">https://velog.io/@moduggagi/서류-난사로-진짜-합격이-될까</guid>
       <pubDate>Thu, 10 Dec 2026 06:31:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>[번역] AI가 개발 속도를 끌어올렸습니다. 접근성 테스트는 어떻게 따라갈까요?</title>
-      <link>https://velog.io/@osohyun0224/ai-speed-accessibility-testing</link>
-      <description>AI로 기획·디자인·개발은 빨라졌지만 QA와 테스트는 그 속도를 따라가지 못하고 있습니다. 접근성을 개선하는 팀은 AI 도입이 아니라 관행의 성숙도에서 달랐습니다. 발견·수정·기록 세 지점에 사람의 판단을 심는 방법을 소개합니다.</description>
-      <guid isPermaLink="false">https://velog.io/@osohyun0224/ai-speed-accessibility-testing</guid>
-      <pubDate>Thu, 03 Dec 2026 18:35:51 +0000</pubDate>
     </item>
     <item>
       <title>2026 연말 회고</title>
@@ -51,13 +44,6 @@
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
-      <title>손흥민이랑 람보르기니가 싸우면 누가 이길까</title>
-      <link>https://velog.io/@ubin_ing/yatchawiki</link>
-      <description>👇 웹사이트로 직접 배틀해볼 수 있어요 : https://yatcha.kro.kr</description>
-      <guid isPermaLink="false">https://velog.io/@ubin_ing/yatchawiki</guid>
-      <pubDate>Wed, 16 Dec 2026 07:51:12 +0000</pubDate>
-    </item>
-    <item>
       <title>자바를 다시 공부해보아요 (JVM)</title>
       <link>https://velog.io/@jyc_20240101/자바를-다시-공부해보아요-JVM</link>
       <description>AI로 코딩시켜놓는 놈이 AI랑 같이 다시 공부하는 Java</description>
@@ -79,18 +65,18 @@
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
+      <title>손흥민이랑 람보르기니가 싸우면 누가 이길까</title>
+      <link>https://velog.io/@ubin_ing/yatchawiki</link>
+      <description>👇 웹사이트로 직접 배틀해볼 수 있어요 : https://yatcha.kro.kr</description>
+      <guid isPermaLink="false">https://velog.io/@ubin_ing/yatchawiki</guid>
+      <pubDate>Wed, 16 Dec 2026 07:51:12 +0000</pubDate>
+    </item>
+    <item>
       <title>크롬 스크린타임, What</title>
       <link>https://velog.io/@hxm2n/크롬-스크린타임-What</link>
       <description>다들 하루에 브라우저를 얼마나 사용하시나요? 저는 브라우저를 하루 평균 4시간 넘게 씁니다. 길게는 6시간까지 사용하는데, 방문 기록을 봐도 그 시간을 어느 사이트에서 보냈는지 알기 어려웠습니다. 스마트폰에서 앱별 사용 시간을 보듯, 브라우저에서도 어떤 사이트를 얼...</description>
       <guid isPermaLink="false">https://velog.io/@hxm2n/크롬-스크린타임-What</guid>
       <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>2027년 심플 달력 무료 공유 (굿노트 · 인쇄용 PDF)</title>
-      <link>https://velog.io/@min_dot/2027년-심플-달력-무료-공유-굿노트-인쇄용-PDF</link>
-      <description>안녕하세요, 민닷입니다. ☺️어느덧 2026년도 한 달밖에 남지 않았네요.시간이 왜 이렇게 빠르게 지나가는지 모르겠어요. 🥹한 해를 마무리하고 새로운 한 해를 준비하는 마음으로 2027년 달력을 만들어 보았습니다.평소 복잡한 디자인보다는 심플하고 깔끔한 디자인을 좋아...</description>
-      <guid isPermaLink="false">https://velog.io/@min_dot/2027년-심플-달력-무료-공유-굿노트-인쇄용-PDF</guid>
-      <pubDate>Sat, 05 Dec 2026 22:54:52 +0000</pubDate>
     </item>
     <item>
       <title>사용자의 84%는 어디서 떠났을까</title>
@@ -114,6 +100,13 @@
       <pubDate>Fri, 04 Dec 2026 23:38:16 +0000</pubDate>
     </item>
     <item>
+      <title>오픈소스 기여에 미친사람 찾습니다</title>
+      <link>https://velog.io/@ehddms0517/오픈소스-기여에-미친사람</link>
+      <description>잠들어 있던 서비스를 부활시켜보겠읍니다.</description>
+      <guid isPermaLink="false">https://velog.io/@ehddms0517/오픈소스-기여에-미친사람</guid>
+      <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
+    </item>
+    <item>
       <title>띠링고 기획기 : 15년 된 문자 서비스를 혼자 다시 만들기</title>
       <link>https://velog.io/@okko8522/띠링고-기획기-15년-된-문자-서비스를-혼자-다시-만들기</link>
       <description>15년 된 아버지의 문자 서비스를 개발자 혼자 처음부터 다시 만들었어요. 띠링고 기획 의도부터 Next.js · NestJS 스택, 여섯 번 낸 인증 서류까지 훑는 0편.</description>
@@ -134,25 +127,11 @@
       <pubDate>Wed, 09 Dec 2026 02:16:07 +0000</pubDate>
     </item>
     <item>
-      <title>오픈소스 기여에 미친사람 찾습니다</title>
-      <link>https://velog.io/@ehddms0517/오픈소스-기여에-미친사람</link>
-      <description>잠들어 있던 서비스를 부활시켜보겠읍니다.</description>
-      <guid isPermaLink="false">https://velog.io/@ehddms0517/오픈소스-기여에-미친사람</guid>
-      <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
-    </item>
-    <item>
       <title>홈서버 구축기: Ubuntu 설치부터 WireGuard 외부 SSH까지</title>
       <link>https://velog.io/@dongmin_0204/홈서버-구축기-Ubuntu-설치부터-WireGuard-외부-SSH까지</link>
       <description>설치 시작부터 외부 SSH 접속까지 약 1시간이 걸렸습니다! 공유기에서 개방한 포트는 UDP 51820 하나로 ssh 접속이 외부에서 됩니다:) thank you claude^^</description>
       <guid isPermaLink="false">https://velog.io/@dongmin_0204/홈서버-구축기-Ubuntu-설치부터-WireGuard-외부-SSH까지</guid>
       <pubDate>Sun, 13 Dec 2026 06:43:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHub 쓰시는 분들! 개발자를 위한 연말 결산 서비스를 만들어 봤습니다.</title>
-      <link>https://velog.io/@justcallmelight_/regit</link>
-      <description>Spotify Wrapped처럼 개발자도 자신의 한 해를 돌아볼 수 있다면? GitHub 활동 기록부터 나만의 개발자 Identity까지, 개발자를 위한 연말 결산 서비스 re:git.을 만들었습니다.</description>
-      <guid isPermaLink="false">https://velog.io/@justcallmelight_/regit</guid>
-      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
       <title>🤖 설명서 챗봇 PoC를 만들고 평가 세트 48문항으로 채점했다</title>
@@ -162,10 +141,11 @@
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
-      <title>엔비디아, 아마존·메타에 'AI 칩 1년 외상'…수백억 달러 파격 결제 조건 내건 이유</title>
-      <link>https://velog.io/@bbzjun/엔비디아-아마존메타에-ai-칩-1년-외상수백억-달러-파격-결제-조건-내건-이유-2026-12-15</link>
-      <guid isPermaLink="false">https://velog.io/@bbzjun/엔비디아-아마존메타에-ai-칩-1년-외상수백억-달러-파격-결제-조건-내건-이유-2026-12-15</guid>
-      <pubDate>Wed, 16 Dec 2026 07:51:12 +0000</pubDate>
+      <title>GitHub 쓰시는 분들! 개발자를 위한 연말 결산 서비스를 만들어 봤습니다.</title>
+      <link>https://velog.io/@justcallmelight_/regit</link>
+      <description>Spotify Wrapped처럼 개발자도 자신의 한 해를 돌아볼 수 있다면? GitHub 활동 기록부터 나만의 개발자 Identity까지, 개발자를 위한 연말 결산 서비스 re:git.을 만들었습니다.</description>
+      <guid isPermaLink="false">https://velog.io/@justcallmelight_/regit</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
       <title>2026 회고</title>
@@ -175,10 +155,10 @@
       <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
-      <title>[기획] 사진이 올라왔는데, 왜 받아가지 않았을까?</title>
-      <link>https://velog.io/@ssssok/기획-사진이-올라왔는데-왜-받아가지-않았을까</link>
-      <description>안녕하세요! 쏙 팀장 마이찬입니다!오늘은 저희가 사진 정리 기능을 도입하게 된 배경부터 어떻게 했고 어떻게 발전이 될 예정인지 이야기 해보려고 합니다.지난 글에서는 앱을 도입하게 된 이야기를 했었는데요, 사람들이 다시 저희 서비스에 새 사진 알림을 받고 돌아온 순간을 ...</description>
-      <guid isPermaLink="false">https://velog.io/@ssssok/기획-사진이-올라왔는데-왜-받아가지-않았을까</guid>
+      <title>프론트엔드 에러 핸들링</title>
+      <link>https://velog.io/@so356hot/프론트엔드-에러-핸들링</link>
+      <description>1. 에러란? 지난 포스트에서는 브라우저 호환성 사고에 대해 알아보았다. 사고에 대응하기 위해서는 브라우저에서 발생하는 에러들을 잘 수집하는 게 중요하다고 생각해 이번에는 브라우저에서 에러 핸들링을 어떻게 할 수 있는지 알아보려고 한다. 1-1. 오류와 예외 오류...</description>
+      <guid isPermaLink="false">https://velog.io/@so356hot/프론트엔드-에러-핸들링</guid>
       <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
@@ -189,11 +169,17 @@
       <pubDate>Fri, 11 Dec 2026 08:19:18 +0000</pubDate>
     </item>
     <item>
-      <title>프론트엔드 에러 핸들링</title>
-      <link>https://velog.io/@so356hot/프론트엔드-에러-핸들링</link>
-      <description>1. 에러란? 지난 포스트에서는 브라우저 호환성 사고에 대해 알아보았다. 사고에 대응하기 위해서는 브라우저에서 발생하는 에러들을 잘 수집하는 게 중요하다고 생각해 이번에는 브라우저에서 에러 핸들링을 어떻게 할 수 있는지 알아보려고 한다. 1-1. 오류와 예외 오류...</description>
-      <guid isPermaLink="false">https://velog.io/@so356hot/프론트엔드-에러-핸들링</guid>
-      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
+      <title>비전공자의 풀스택 과정 76일차 - Git</title>
+      <link>https://velog.io/@akswjddl881/비전공자의-풀스택-과정-76일차-Git</link>
+      <description>원격 저장소와 충돌</description>
+      <guid isPermaLink="false">https://velog.io/@akswjddl881/비전공자의-풀스택-과정-76일차-Git</guid>
+      <pubDate>Wed, 16 Dec 2026 23:19:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>엔비디아, 아마존·메타에 'AI 칩 1년 외상'…수백억 달러 파격 결제 조건 내건 이유</title>
+      <link>https://velog.io/@bbzjun/엔비디아-아마존메타에-ai-칩-1년-외상수백억-달러-파격-결제-조건-내건-이유-2026-12-15</link>
+      <guid isPermaLink="false">https://velog.io/@bbzjun/엔비디아-아마존메타에-ai-칩-1년-외상수백억-달러-파격-결제-조건-내건-이유-2026-12-15</guid>
+      <pubDate>Wed, 16 Dec 2026 07:51:12 +0000</pubDate>
     </item>
     <item>
       <title>[로컬 LLM] 나만의 첫 워크스테이션 만들기 (2) - 전기세 다이어트와 WOL</title>
@@ -203,18 +189,32 @@
       <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
-      <title>[해킹 소설] 0.75달러의 뻐꾸기 - 1화. 1,040원의 오차 (AWS · eBPF)</title>
-      <link>https://velog.io/@heavyuser73/hacking-novel-cuckoo-75-cents-ep01</link>
-      <description>판교 개발자가 망 분리된 AWS 스테이징에서 발견한 0.75달러(1,040원)의 오차. eBPF와 패킷 추적으로 파헤친 양자내성암호 공급망 백도어의 비밀을 그린 2026년 현대 해킹 단편 소설 《0.75달러의 뻐꾸기》 1화입니다.</description>
-      <guid isPermaLink="false">https://velog.io/@heavyuser73/hacking-novel-cuckoo-75-cents-ep01</guid>
-      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
-    </item>
-    <item>
       <title>Kotlin Contributor, 오픈소스 3번째 기여</title>
       <link>https://velog.io/@stdiodh/Kotlin-Contributor오픈소스-3번째-기여</link>
       <description>주력으로 쓰던 언어의 컨트리뷰터가 되기까지..</description>
       <guid isPermaLink="false">https://velog.io/@stdiodh/Kotlin-Contributor오픈소스-3번째-기여</guid>
       <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>[기획] 사진이 올라왔는데, 왜 받아가지 않았을까?</title>
+      <link>https://velog.io/@ssssok/기획-사진이-올라왔는데-왜-받아가지-않았을까</link>
+      <description>안녕하세요! 쏙 팀장 마이찬입니다!오늘은 저희가 사진 정리 기능을 도입하게 된 배경부터 어떻게 했고 어떻게 발전이 될 예정인지 이야기 해보려고 합니다.지난 글에서는 앱을 도입하게 된 이야기를 했었는데요, 사람들이 다시 저희 서비스에 새 사진 알림을 받고 돌아온 순간을 ...</description>
+      <guid isPermaLink="false">https://velog.io/@ssssok/기획-사진이-올라왔는데-왜-받아가지-않았을까</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>친구들만 쓸 줄 알았던 앱에 모니터링을 붙인 썰 (TelemetryDeck에서 PostHog로)</title>
+      <link>https://velog.io/@moduggagi/친구들만-쓸-줄-알았던-앱에-모니터링을-붙인-썰-TelemetryDeck에서-PostHog로</link>
+      <description>제가 만든 취준관리 앱에 모니터링을 붙였습니다! TelemetryDeck에서 PostHog로 옮긴 이유와 대시보드로 처음 보게 된 숫자들, 그리고 생각보다 많았던 다운로드 이야기 입니다!</description>
+      <guid isPermaLink="false">https://velog.io/@moduggagi/친구들만-쓸-줄-알았던-앱에-모니터링을-붙인-썰-TelemetryDeck에서-PostHog로</guid>
+      <pubDate>Wed, 16 Dec 2026 23:19:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>max 5,000짜리 스레드 풀이 스레드를 하나도 늘리지 않은 이유</title>
+      <link>https://velog.io/@hyeonsu/max-5000짜리-스레드-풀이-스레드를-하나도-늘리지-않은-이유</link>
+      <description>큐가 300,000이면 max 5,000은 쓰이지 않습니다. 스파이크 테스트에서 찾은 스레드 풀 설정 문제와 개선 과정</description>
+      <guid isPermaLink="false">https://velog.io/@hyeonsu/max-5000짜리-스레드-풀이-스레드를-하나도-늘리지-않은-이유</guid>
+      <pubDate>Wed, 16 Dec 2026 23:19:14 +0000</pubDate>
     </item>
   </channel>
 </rss>
