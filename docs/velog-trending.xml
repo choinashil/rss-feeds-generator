@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:19:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:55:27 +0000</lastBuildDate>
     <item>
       <title>서류 난사로 진짜 합격이 될까?</title>
       <link>https://velog.io/@moduggagi/서류-난사로-진짜-합격이-될까</link>
@@ -44,13 +44,6 @@
       <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
-      <title>자바를 다시 공부해보아요 (JVM)</title>
-      <link>https://velog.io/@jyc_20240101/자바를-다시-공부해보아요-JVM</link>
-      <description>AI로 코딩시켜놓는 놈이 AI랑 같이 다시 공부하는 Java</description>
-      <guid isPermaLink="false">https://velog.io/@jyc_20240101/자바를-다시-공부해보아요-JVM</guid>
-      <pubDate>Fri, 04 Dec 2026 23:38:16 +0000</pubDate>
-    </item>
-    <item>
       <title>영수증사진기가 100만원? 3만원에 만들기</title>
       <link>https://velog.io/@jisung719/영수증사진기가-100만원-3만원에-만들기</link>
       <description>동아리 부스나 모임에서 영수증 사진기가 있으면 좋겠다고 생각했다.. 잘못 봤나? 뭔 영수증 프린터가 100만 원이나 하는 거지? 그냥 저렴하게 직접 만들자!</description>
@@ -72,13 +65,6 @@
       <pubDate>Wed, 16 Dec 2026 07:51:12 +0000</pubDate>
     </item>
     <item>
-      <title>크롬 스크린타임, What</title>
-      <link>https://velog.io/@hxm2n/크롬-스크린타임-What</link>
-      <description>다들 하루에 브라우저를 얼마나 사용하시나요? 저는 브라우저를 하루 평균 4시간 넘게 씁니다. 길게는 6시간까지 사용하는데, 방문 기록을 봐도 그 시간을 어느 사이트에서 보냈는지 알기 어려웠습니다. 스마트폰에서 앱별 사용 시간을 보듯, 브라우저에서도 어떤 사이트를 얼...</description>
-      <guid isPermaLink="false">https://velog.io/@hxm2n/크롬-스크린타임-What</guid>
-      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
-    </item>
-    <item>
       <title>사용자의 84%는 어디서 떠났을까</title>
       <link>https://velog.io/@vlmbuyd/사용자의-84는-어디서-떠났을까</link>
       <description>EP.4 퍼널 분석과 가설 검증 사이클을 통한 첫 사용 경험 개선</description>
@@ -86,11 +72,11 @@
       <pubDate>Sun, 06 Dec 2026 23:03:34 +0000</pubDate>
     </item>
     <item>
-      <title>마이스터고 학생이 본 AI 시대의 개발자</title>
-      <link>https://velog.io/@justcallmelight_/AI-시대의-개발자</link>
-      <description>최근 AI가 발전하면서 개발자라는 직업이 사라질 것이라는 이야기를 정말 많이 접하게 돼요. AI가 코드를 짜주고, 터미널을 조작하고, 오류를 해결하고, 이제는 컴퓨터를 직접 조작하거나 하나의 서비스를 처음부터 만들어 주기도 하니까요. 저는 현재 미림마이스</description>
-      <guid isPermaLink="false">https://velog.io/@justcallmelight_/AI-시대의-개발자</guid>
-      <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
+      <title>크롬 스크린타임, What</title>
+      <link>https://velog.io/@hxm2n/크롬-스크린타임-What</link>
+      <description>다들 하루에 브라우저를 얼마나 사용하시나요? 저는 브라우저를 하루 평균 4시간 넘게 씁니다. 길게는 6시간까지 사용하는데, 방문 기록을 봐도 그 시간을 어느 사이트에서 보냈는지 알기 어려웠습니다. 스마트폰에서 앱별 사용 시간을 보듯, 브라우저에서도 어떤 사이트를 얼...</description>
+      <guid isPermaLink="false">https://velog.io/@hxm2n/크롬-스크린타임-What</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
       <title>첫 프로젝트가 끝났다. 나는 좋은 PM이었을까</title>
@@ -120,13 +106,6 @@
       <pubDate>Mon, 14 Dec 2026 06:54:31 +0000</pubDate>
     </item>
     <item>
-      <title>뿌링클 하나로 시작한 토이 프로젝트, 클린 코드 스킬로 프로덕트로 만들기</title>
-      <link>https://velog.io/@spoyocode/뿌링클-하나로-시작한-토이-프로젝트-클린-코드-스킬로-프로덕트-다잡기</link>
-      <description>뿌링클 하나를 대가로 시작한 토이 프로젝트가 400명이 쓰는 프로덕트가 되었습니다. 프로덕트로 다듬으면서 코드 품질을 다잡은 여정을 풉니다.</description>
-      <guid isPermaLink="false">https://velog.io/@spoyocode/뿌링클-하나로-시작한-토이-프로젝트-클린-코드-스킬로-프로덕트-다잡기</guid>
-      <pubDate>Wed, 09 Dec 2026 02:16:07 +0000</pubDate>
-    </item>
-    <item>
       <title>홈서버 구축기: Ubuntu 설치부터 WireGuard 외부 SSH까지</title>
       <link>https://velog.io/@dongmin_0204/홈서버-구축기-Ubuntu-설치부터-WireGuard-외부-SSH까지</link>
       <description>설치 시작부터 외부 SSH 접속까지 약 1시간이 걸렸습니다! 공유기에서 개방한 포트는 UDP 51820 하나로 ssh 접속이 외부에서 됩니다:) thank you claude^^</description>
@@ -134,24 +113,10 @@
       <pubDate>Sun, 13 Dec 2026 06:43:16 +0000</pubDate>
     </item>
     <item>
-      <title>🤖 설명서 챗봇 PoC를 만들고 평가 세트 48문항으로 채점했다</title>
-      <link>https://velog.io/@dev-hsl-960221/faq-chatbot-poc-eval-set</link>
-      <description>FAQ가 있는데도 같은 문의가 반복됐다. FAQ 챗봇을 PoC로 만들면서 API보다 평가 세트를 먼저 만들었고 48문항으로 일곱 번 채점한 과정을 정리했다.</description>
-      <guid isPermaLink="false">https://velog.io/@dev-hsl-960221/faq-chatbot-poc-eval-set</guid>
-      <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
-    </item>
-    <item>
       <title>GitHub 쓰시는 분들! 개발자를 위한 연말 결산 서비스를 만들어 봤습니다.</title>
       <link>https://velog.io/@justcallmelight_/regit</link>
       <description>Spotify Wrapped처럼 개발자도 자신의 한 해를 돌아볼 수 있다면? GitHub 활동 기록부터 나만의 개발자 Identity까지, 개발자를 위한 연말 결산 서비스 re:git.을 만들었습니다.</description>
       <guid isPermaLink="false">https://velog.io/@justcallmelight_/regit</guid>
-      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026 회고</title>
-      <link>https://velog.io/@soheelog/2026-회고-fh6cpych</link>
-      <description>2026년도 2주 남았다. 마침 일도 없고 오랜만에 글도 쓸겸 회고를 시작한다.올초에 개발자로 취업에 성공하고 걱정과 설렘으로 한 해를 시작했는데, 팀원들이 모두 다정하고 똑똑하신 덕분에 행복한 하루하루를 보낼 수 있었다.입사 후 WCS 프로젝트를 맡게 되었는데PLC,...</description>
-      <guid isPermaLink="false">https://velog.io/@soheelog/2026-회고-fh6cpych</guid>
       <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
@@ -162,30 +127,31 @@
       <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
-      <title>Claude가 짠 코드, Claude 혼자 리뷰해도 될까? — Claude·Codex·Gemini 3중 AI 코드 리뷰 실전기</title>
-      <link>https://velog.io/@m05214/claude-codex-gemini-ai-code-review</link>
-      <description>요약: 코드는 Claude가 짜고, 리뷰는 Claude·Codex·Gemini 세 모델이 합니다. 리뷰는 그대로 반영하지 않고, 지적마다 Claude가 맞는지 다시 검증한 뒤 반영합니다.제 주력 AI 에이전트는 Claude Code입니다. 회사에서 Max 계정을 지원해...</description>
-      <guid isPermaLink="false">https://velog.io/@m05214/claude-codex-gemini-ai-code-review</guid>
-      <pubDate>Fri, 11 Dec 2026 08:19:18 +0000</pubDate>
+      <title>2026 연말 회고</title>
+      <link>https://velog.io/@hseungjae/2026-연말-회고</link>
+      <description>돈 많은 백수가 꿈인 사람의 2026 연말 회고</description>
+      <guid isPermaLink="false">https://velog.io/@hseungjae/2026-연말-회고</guid>
+      <pubDate>Thu, 17 Dec 2026 20:55:27 +0000</pubDate>
     </item>
     <item>
-      <title>비전공자의 풀스택 과정 76일차 - Git</title>
-      <link>https://velog.io/@akswjddl881/비전공자의-풀스택-과정-76일차-Git</link>
-      <description>원격 저장소와 충돌</description>
-      <guid isPermaLink="false">https://velog.io/@akswjddl881/비전공자의-풀스택-과정-76일차-Git</guid>
-      <pubDate>Wed, 16 Dec 2026 23:19:14 +0000</pubDate>
+      <title>내돈내산 .dev 도메인 마련하기</title>
+      <link>https://velog.io/@hraverals/내돈내산-.dev-도메인-마련하기</link>
+      <description>이번에 개인 포트폴리오 페이지를 꾸미며, 도메인 구매에 대해 알아보게 되었다.우리가 웹사이트를 만들어 세상에 공개하고 나만의 주소를 붙이기까지는 크게 세 단계를 거친다. 먼저 완성된 포트폴리오 사이트를 서버(또는 호스팅 플랫폼)에 배포하여 고유한 IP 주소를 확보한다....</description>
+      <guid isPermaLink="false">https://velog.io/@hraverals/내돈내산-.dev-도메인-마련하기</guid>
+      <pubDate>Thu, 17 Dec 2026 20:55:27 +0000</pubDate>
     </item>
     <item>
-      <title>엔비디아, 아마존·메타에 'AI 칩 1년 외상'…수백억 달러 파격 결제 조건 내건 이유</title>
-      <link>https://velog.io/@bbzjun/엔비디아-아마존메타에-ai-칩-1년-외상수백억-달러-파격-결제-조건-내건-이유-2026-12-15</link>
-      <guid isPermaLink="false">https://velog.io/@bbzjun/엔비디아-아마존메타에-ai-칩-1년-외상수백억-달러-파격-결제-조건-내건-이유-2026-12-15</guid>
-      <pubDate>Wed, 16 Dec 2026 07:51:12 +0000</pubDate>
+      <title>🤖 설명서 챗봇 PoC를 만들고 평가 세트 48문항으로 채점했다</title>
+      <link>https://velog.io/@dev-hsl-960221/faq-chatbot-poc-eval-set</link>
+      <description>FAQ가 있는데도 같은 문의가 반복됐다. FAQ 챗봇을 PoC로 만들면서 API보다 평가 세트를 먼저 만들었고 48문항으로 일곱 번 채점한 과정을 정리했다.</description>
+      <guid isPermaLink="false">https://velog.io/@dev-hsl-960221/faq-chatbot-poc-eval-set</guid>
+      <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
     </item>
     <item>
-      <title>[로컬 LLM] 나만의 첫 워크스테이션 만들기 (2) - 전기세 다이어트와 WOL</title>
-      <link>https://velog.io/@ch02/로컬-LLM-나만의-첫-워크스테이션-만들기-2-전기세-다이어트와-WOL</link>
-      <description>이전 글에서 X299 + i9-10920X + DDR4 128GB + RX 7900 XTX 조합으로 로컬 AI용 홈랩 본체를 조립했습니다. 막상 세팅을 마치고 집에서 서버처럼 굴려보려 하니 곧바로 현실적인 벽에 부딪혔습니다. 유휴 소비전력이었습니다.아무것도 돌리지 않고...</description>
-      <guid isPermaLink="false">https://velog.io/@ch02/로컬-LLM-나만의-첫-워크스테이션-만들기-2-전기세-다이어트와-WOL</guid>
+      <title>2026 회고</title>
+      <link>https://velog.io/@soheelog/2026-회고-fh6cpych</link>
+      <description>2026년도 2주 남았다. 마침 일도 없고 오랜만에 글도 쓸겸 회고를 시작한다.올초에 개발자로 취업에 성공하고 걱정과 설렘으로 한 해를 시작했는데, 팀원들이 모두 다정하고 똑똑하신 덕분에 행복한 하루하루를 보낼 수 있었다.입사 후 WCS 프로젝트를 맡게 되었는데PLC,...</description>
+      <guid isPermaLink="false">https://velog.io/@soheelog/2026-회고-fh6cpych</guid>
       <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
@@ -196,10 +162,24 @@
       <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
-      <title>[기획] 사진이 올라왔는데, 왜 받아가지 않았을까?</title>
-      <link>https://velog.io/@ssssok/기획-사진이-올라왔는데-왜-받아가지-않았을까</link>
-      <description>안녕하세요! 쏙 팀장 마이찬입니다!오늘은 저희가 사진 정리 기능을 도입하게 된 배경부터 어떻게 했고 어떻게 발전이 될 예정인지 이야기 해보려고 합니다.지난 글에서는 앱을 도입하게 된 이야기를 했었는데요, 사람들이 다시 저희 서비스에 새 사진 알림을 받고 돌아온 순간을 ...</description>
-      <guid isPermaLink="false">https://velog.io/@ssssok/기획-사진이-올라왔는데-왜-받아가지-않았을까</guid>
+      <title>Claude가 짠 코드, Claude 혼자 리뷰해도 될까? — Claude·Codex·Gemini 3중 AI 코드 리뷰 실전기</title>
+      <link>https://velog.io/@m05214/claude-codex-gemini-ai-code-review</link>
+      <description>요약: 코드는 Claude가 짜고, 리뷰는 Claude·Codex·Gemini 세 모델이 합니다. 리뷰는 그대로 반영하지 않고, 지적마다 Claude가 맞는지 다시 검증한 뒤 반영합니다.제 주력 AI 에이전트는 Claude Code입니다. 회사에서 Max 계정을 지원해...</description>
+      <guid isPermaLink="false">https://velog.io/@m05214/claude-codex-gemini-ai-code-review</guid>
+      <pubDate>Fri, 11 Dec 2026 08:19:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>max 5,000짜리 스레드 풀이 스레드를 하나도 늘리지 않은 이유</title>
+      <link>https://velog.io/@hyeonsu/max-5000짜리-스레드-풀이-스레드를-하나도-늘리지-않은-이유</link>
+      <description>큐가 300,000이면 max 5,000은 쓰이지 않습니다. 스파이크 테스트에서 찾은 스레드 풀 설정 문제와 개선 과정</description>
+      <guid isPermaLink="false">https://velog.io/@hyeonsu/max-5000짜리-스레드-풀이-스레드를-하나도-늘리지-않은-이유</guid>
+      <pubDate>Wed, 16 Dec 2026 23:19:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>[로컬 LLM] 나만의 첫 워크스테이션 만들기 (2) - 전기세 다이어트와 WOL</title>
+      <link>https://velog.io/@ch02/로컬-LLM-나만의-첫-워크스테이션-만들기-2-전기세-다이어트와-WOL</link>
+      <description>이전 글에서 X299 + i9-10920X + DDR4 128GB + RX 7900 XTX 조합으로 로컬 AI용 홈랩 본체를 조립했습니다. 막상 세팅을 마치고 집에서 서버처럼 굴려보려 하니 곧바로 현실적인 벽에 부딪혔습니다. 유휴 소비전력이었습니다.아무것도 돌리지 않고...</description>
+      <guid isPermaLink="false">https://velog.io/@ch02/로컬-LLM-나만의-첫-워크스테이션-만들기-2-전기세-다이어트와-WOL</guid>
       <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
@@ -210,11 +190,31 @@
       <pubDate>Wed, 16 Dec 2026 23:19:14 +0000</pubDate>
     </item>
     <item>
-      <title>max 5,000짜리 스레드 풀이 스레드를 하나도 늘리지 않은 이유</title>
-      <link>https://velog.io/@hyeonsu/max-5000짜리-스레드-풀이-스레드를-하나도-늘리지-않은-이유</link>
-      <description>큐가 300,000이면 max 5,000은 쓰이지 않습니다. 스파이크 테스트에서 찾은 스레드 풀 설정 문제와 개선 과정</description>
-      <guid isPermaLink="false">https://velog.io/@hyeonsu/max-5000짜리-스레드-풀이-스레드를-하나도-늘리지-않은-이유</guid>
+      <title>비전공자의 풀스택 과정 76일차 - Git</title>
+      <link>https://velog.io/@akswjddl881/비전공자의-풀스택-과정-76일차-Git</link>
+      <description>원격 저장소와 충돌</description>
+      <guid isPermaLink="false">https://velog.io/@akswjddl881/비전공자의-풀스택-과정-76일차-Git</guid>
       <pubDate>Wed, 16 Dec 2026 23:19:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>[기획] 사진이 올라왔는데, 왜 받아가지 않았을까?</title>
+      <link>https://velog.io/@ssssok/기획-사진이-올라왔는데-왜-받아가지-않았을까</link>
+      <description>안녕하세요! 쏙 팀장 마이찬입니다!오늘은 저희가 사진 정리 기능을 도입하게 된 배경부터 어떻게 했고 어떻게 발전이 될 예정인지 이야기 해보려고 합니다.지난 글에서는 앱을 도입하게 된 이야기를 했었는데요, 사람들이 다시 저희 서비스에 새 사진 알림을 받고 돌아온 순간을 ...</description>
+      <guid isPermaLink="false">https://velog.io/@ssssok/기획-사진이-올라왔는데-왜-받아가지-않았을까</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>엔비디아, 아마존·메타에 'AI 칩 1년 외상'…수백억 달러 파격 결제 조건 내건 이유</title>
+      <link>https://velog.io/@bbzjun/엔비디아-아마존메타에-ai-칩-1년-외상수백억-달러-파격-결제-조건-내건-이유-2026-12-15</link>
+      <guid isPermaLink="false">https://velog.io/@bbzjun/엔비디아-아마존메타에-ai-칩-1년-외상수백억-달러-파격-결제-조건-내건-이유-2026-12-15</guid>
+      <pubDate>Wed, 16 Dec 2026 07:51:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>[기획] 사용자는 왜 다시 들어오지 않았을까?</title>
+      <link>https://velog.io/@ssssok/기획-사람을-붙잡으려고-넣은-로그인이-사람을-놓치고-있었다</link>
+      <description>방이 사라지지 않게 됐습니다. 그럼 이제 사람들이 다시 돌아올까요?안녕하세요 sssOK 백엔드 담당, 현미밥입니다! 지난 편에서 해니가 방 만료 기한을 없앤 이야기를 했는데요, 오늘은 그 다음 이야기, 회원과 방 목록을 붙이고 사람들이 쏙을 다시 찾아오게 만들려고 했던...</description>
+      <guid isPermaLink="false">https://velog.io/@ssssok/기획-사람을-붙잡으려고-넣은-로그인이-사람을-놓치고-있었다</guid>
+      <pubDate>Thu, 17 Dec 2026 20:55:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
