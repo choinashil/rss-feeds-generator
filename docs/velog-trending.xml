@@ -7,13 +7,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:55:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:01:06 +0000</lastBuildDate>
     <item>
       <title>서류 난사로 진짜 합격이 될까?</title>
       <link>https://velog.io/@moduggagi/서류-난사로-진짜-합격이-될까</link>
       <description>아직도 채용공고 노션으로 관리하는 사람????? 🫪🫪</description>
       <guid isPermaLink="false">https://velog.io/@moduggagi/서류-난사로-진짜-합격이-될까</guid>
       <pubDate>Thu, 10 Dec 2026 06:31:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>ZFN05 무료 중계 채널 황인수 페레이라 경기시간</title>
+      <link>https://velog.io/@hadongy/ZFN05-무료-중계-채널-황인수-페레이라-경기시간</link>
+      <description>ZFN05 무료 중계로 볼 수 있을까?황인수와 페레이라의 맞대결은 어디서 무료로 볼 수 있고 몇 시에 시작할까요? 언더카드는 치지직 생중계, 메인카드는 UFC 파이트 패스 중계로 나뉘며 경기 종료 후 유튜브 다시보기와 하이라이트가 제공됩니다. 지금 바로 ZFN05 무료...</description>
+      <guid isPermaLink="false">https://velog.io/@hadongy/ZFN05-무료-중계-채널-황인수-페레이라-경기시간</guid>
+      <pubDate>Sat, 19 Dec 2026 20:01:06 +0000</pubDate>
     </item>
     <item>
       <title>2026 연말 회고</title>
@@ -65,13 +72,6 @@
       <pubDate>Wed, 16 Dec 2026 07:51:12 +0000</pubDate>
     </item>
     <item>
-      <title>크롬 스크린타임, What</title>
-      <link>https://velog.io/@hxm2n/크롬-스크린타임-What</link>
-      <description>다들 하루에 브라우저를 얼마나 사용하시나요? 저는 브라우저를 하루 평균 4시간 넘게 씁니다. 길게는 6시간까지 사용하는데, 방문 기록을 봐도 그 시간을 어느 사이트에서 보냈는지 알기 어려웠습니다. 스마트폰에서 앱별 사용 시간을 보듯, 브라우저에서도 어떤 사이트를 얼...</description>
-      <guid isPermaLink="false">https://velog.io/@hxm2n/크롬-스크린타임-What</guid>
-      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
-    </item>
-    <item>
       <title>사용자의 84%는 어디서 떠났을까</title>
       <link>https://velog.io/@vlmbuyd/사용자의-84는-어디서-떠났을까</link>
       <description>EP.4 퍼널 분석과 가설 검증 사이클을 통한 첫 사용 경험 개선</description>
@@ -79,11 +79,11 @@
       <pubDate>Sun, 06 Dec 2026 23:03:34 +0000</pubDate>
     </item>
     <item>
-      <title>오픈소스 기여에 미친사람 찾습니다</title>
-      <link>https://velog.io/@ehddms0517/오픈소스-기여에-미친사람</link>
-      <description>잠들어 있던 서비스를 부활시켜보겠읍니다.</description>
-      <guid isPermaLink="false">https://velog.io/@ehddms0517/오픈소스-기여에-미친사람</guid>
-      <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
+      <title>크롬 스크린타임, What</title>
+      <link>https://velog.io/@hxm2n/크롬-스크린타임-What</link>
+      <description>다들 하루에 브라우저를 얼마나 사용하시나요? 저는 브라우저를 하루 평균 4시간 넘게 씁니다. 길게는 6시간까지 사용하는데, 방문 기록을 봐도 그 시간을 어느 사이트에서 보냈는지 알기 어려웠습니다. 스마트폰에서 앱별 사용 시간을 보듯, 브라우저에서도 어떤 사이트를 얼...</description>
+      <guid isPermaLink="false">https://velog.io/@hxm2n/크롬-스크린타임-What</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
       <title>띠링고 기획기 : 15년 된 문자 서비스를 혼자 다시 만들기</title>
@@ -100,17 +100,18 @@
       <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
+      <title>오픈소스 기여에 미친사람 찾습니다</title>
+      <link>https://velog.io/@ehddms0517/오픈소스-기여에-미친사람</link>
+      <description>잠들어 있던 서비스를 부활시켜보겠읍니다.</description>
+      <guid isPermaLink="false">https://velog.io/@ehddms0517/오픈소스-기여에-미친사람</guid>
+      <pubDate>Tue, 08 Dec 2026 05:31:22 +0000</pubDate>
+    </item>
+    <item>
       <title>홈서버 구축기: Ubuntu 설치부터 WireGuard 외부 SSH까지</title>
       <link>https://velog.io/@dongmin_0204/홈서버-구축기-Ubuntu-설치부터-WireGuard-외부-SSH까지</link>
       <description>설치 시작부터 외부 SSH 접속까지 약 1시간이 걸렸습니다! 공유기에서 개방한 포트는 UDP 51820 하나로 ssh 접속이 외부에서 됩니다:) thank you claude^^</description>
       <guid isPermaLink="false">https://velog.io/@dongmin_0204/홈서버-구축기-Ubuntu-설치부터-WireGuard-외부-SSH까지</guid>
       <pubDate>Sun, 13 Dec 2026 06:43:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>어질러진 생각들을 정리하기 [2026 1년 회고]</title>
-      <link>https://velog.io/@gms72901217/어질러진-생각들을-정리하기-2026-1년-회고</link>
-      <guid isPermaLink="false">https://velog.io/@gms72901217/어질러진-생각들을-정리하기-2026-1년-회고</guid>
-      <pubDate>Mon, 14 Dec 2026 06:54:31 +0000</pubDate>
     </item>
     <item>
       <title>2026 연말 회고</title>
@@ -127,6 +128,12 @@
       <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
+      <title>어질러진 생각들을 정리하기 [2026 1년 회고]</title>
+      <link>https://velog.io/@gms72901217/어질러진-생각들을-정리하기-2026-1년-회고</link>
+      <guid isPermaLink="false">https://velog.io/@gms72901217/어질러진-생각들을-정리하기-2026-1년-회고</guid>
+      <pubDate>Mon, 14 Dec 2026 06:54:31 +0000</pubDate>
+    </item>
+    <item>
       <title>내돈내산 .dev 도메인 마련하기</title>
       <link>https://velog.io/@hraverals/내돈내산-.dev-도메인-마련하기</link>
       <description>이번에 개인 포트폴리오 페이지를 꾸미며, 도메인 구매에 대해 알아보게 되었다.우리가 웹사이트를 만들어 세상에 공개하고 나만의 주소를 붙이기까지는 크게 세 단계를 거친다. 먼저 완성된 포트폴리오 사이트를 서버(또는 호스팅 플랫폼)에 배포하여 고유한 IP 주소를 확보한다....</description>
@@ -134,18 +141,25 @@
       <pubDate>Thu, 17 Dec 2026 20:55:27 +0000</pubDate>
     </item>
     <item>
-      <title>리눅스 커널 이야기 - 5. swap, 메모리 증설의 포인트</title>
-      <link>https://velog.io/@iamtaekjun/리눅스-커널-이야기-5.-swap-메모리-증설의-포인트</link>
-      <description>『DevOps와 SE를 위한 리눅스 커널 이야기』(강진우, 인사이트) 5장을 읽고 정리한 글입니다.</description>
-      <guid isPermaLink="false">https://velog.io/@iamtaekjun/리눅스-커널-이야기-5.-swap-메모리-증설의-포인트</guid>
-      <pubDate>Fri, 18 Dec 2026 20:55:41 +0000</pubDate>
-    </item>
-    <item>
       <title>2026 회고</title>
       <link>https://velog.io/@soheelog/2026-회고-fh6cpych</link>
       <description>2026년도 2주 남았다. 마침 일도 없고 오랜만에 글도 쓸겸 회고를 시작한다.올초에 개발자로 취업에 성공하고 걱정과 설렘으로 한 해를 시작했는데, 팀원들이 모두 다정하고 똑똑하신 덕분에 행복한 하루하루를 보낼 수 있었다.입사 후 WCS 프로젝트를 맡게 되었는데PLC,...</description>
       <guid isPermaLink="false">https://velog.io/@soheelog/2026-회고-fh6cpych</guid>
       <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026년 하반기 돌아보기</title>
+      <link>https://velog.io/@its_fe/2026년-하반기-돌아보기</link>
+      <description>조금 이른 2026년 마무리</description>
+      <guid isPermaLink="false">https://velog.io/@its_fe/2026년-하반기-돌아보기</guid>
+      <pubDate>Sat, 19 Dec 2026 20:01:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>리눅스 커널 이야기 - 5. swap, 메모리 증설의 포인트</title>
+      <link>https://velog.io/@iamtaekjun/리눅스-커널-이야기-5.-swap-메모리-증설의-포인트</link>
+      <description>『DevOps와 SE를 위한 리눅스 커널 이야기』(강진우, 인사이트) 5장을 읽고 정리한 글입니다.</description>
+      <guid isPermaLink="false">https://velog.io/@iamtaekjun/리눅스-커널-이야기-5.-swap-메모리-증설의-포인트</guid>
+      <pubDate>Fri, 18 Dec 2026 20:55:41 +0000</pubDate>
     </item>
     <item>
       <title>🤖 설명서 챗봇 PoC를 만들고 평가 세트 48문항으로 채점했다</title>
@@ -169,11 +183,11 @@
       <pubDate>Fri, 11 Dec 2026 08:19:18 +0000</pubDate>
     </item>
     <item>
-      <title>[로컬 LLM] 나만의 첫 워크스테이션 만들기 (2) - 전기세 다이어트와 WOL</title>
-      <link>https://velog.io/@ch02/로컬-LLM-나만의-첫-워크스테이션-만들기-2-전기세-다이어트와-WOL</link>
-      <description>이전 글에서 X299 + i9-10920X + DDR4 128GB + RX 7900 XTX 조합으로 로컬 AI용 홈랩 본체를 조립했습니다. 막상 세팅을 마치고 집에서 서버처럼 굴려보려 하니 곧바로 현실적인 벽에 부딪혔습니다. 유휴 소비전력이었습니다.아무것도 돌리지 않고...</description>
-      <guid isPermaLink="false">https://velog.io/@ch02/로컬-LLM-나만의-첫-워크스테이션-만들기-2-전기세-다이어트와-WOL</guid>
-      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
+      <title>nest build 대신 NestJS 앱을 Rust 바이너리로 옮겨 보는 nest-ultrafast</title>
+      <link>https://velog.io/@junjuny0227/48</link>
+      <description>npx nest-ultrafast check 한 번만 부탁드립니다. 가능하면 GitHub Star도...</description>
+      <guid isPermaLink="false">https://velog.io/@junjuny0227/48</guid>
+      <pubDate>Sat, 19 Dec 2026 20:01:06 +0000</pubDate>
     </item>
     <item>
       <title>max 5,000짜리 스레드 풀이 스레드를 하나도 늘리지 않은 이유</title>
@@ -183,31 +197,11 @@
       <pubDate>Wed, 16 Dec 2026 23:19:14 +0000</pubDate>
     </item>
     <item>
-      <title>비전공자의 풀스택 과정 75일차 - Git</title>
-      <link>https://velog.io/@akswjddl881/비전공자의-풀스택-과정-75일차-Git</link>
-      <description>브랜치 (branch)</description>
-      <guid isPermaLink="false">https://velog.io/@akswjddl881/비전공자의-풀스택-과정-75일차-Git</guid>
-      <pubDate>Fri, 18 Dec 2026 20:55:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Activation Function</title>
-      <link>https://velog.io/@hojin0155/Activation-Function</link>
-      <guid isPermaLink="false">https://velog.io/@hojin0155/Activation-Function</guid>
-      <pubDate>Fri, 18 Dec 2026 20:55:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>E.D 정리[3]</title>
-      <link>https://velog.io/@ert/E.D-정리3</link>
-      <description>경사하강법</description>
-      <guid isPermaLink="false">https://velog.io/@ert/E.D-정리3</guid>
-      <pubDate>Fri, 18 Dec 2026 20:55:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>요새 제 기술 블로그 모음</title>
-      <link>https://velog.io/@rogeaustine/요새-제-기술-블로그-모음</link>
-      <description>커버걸은 카리나 예쁜다고 생각하니 여기에 놨음</description>
-      <guid isPermaLink="false">https://velog.io/@rogeaustine/요새-제-기술-블로그-모음</guid>
-      <pubDate>Fri, 18 Dec 2026 20:55:41 +0000</pubDate>
+      <title>[로컬 LLM] 나만의 첫 워크스테이션 만들기 (2) - 전기세 다이어트와 WOL</title>
+      <link>https://velog.io/@ch02/로컬-LLM-나만의-첫-워크스테이션-만들기-2-전기세-다이어트와-WOL</link>
+      <description>이전 글에서 X299 + i9-10920X + DDR4 128GB + RX 7900 XTX 조합으로 로컬 AI용 홈랩 본체를 조립했습니다. 막상 세팅을 마치고 집에서 서버처럼 굴려보려 하니 곧바로 현실적인 벽에 부딪혔습니다. 유휴 소비전력이었습니다.아무것도 돌리지 않고...</description>
+      <guid isPermaLink="false">https://velog.io/@ch02/로컬-LLM-나만의-첫-워크스테이션-만들기-2-전기세-다이어트와-WOL</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:27 +0000</pubDate>
     </item>
     <item>
       <title>AICE Associate 합격 후기(11.7 시험)</title>
@@ -215,6 +209,12 @@
       <description>안녕하세요. 재수 끝에 드디어 AICE Associate 따고 싱글벙글한 마음으로 후기 쓰러 왔습니당 ㅎ저는 지난 6월 시험에서 63점으로 떨어졌구 이번에는 100점으로 합격했어요!!!!!🎇</description>
       <guid isPermaLink="false">https://velog.io/@2rkdud0313/AICE-Associate-합격-후기11.7-시험</guid>
       <pubDate>Fri, 18 Dec 2026 20:55:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>리눅스 보안취약점 알아보면서 쓰는 글</title>
+      <link>https://velog.io/@joohr1234/리눅스-보안취약점-알아보면서-쓰는-글</link>
+      <guid isPermaLink="false">https://velog.io/@joohr1234/리눅스-보안취약점-알아보면서-쓰는-글</guid>
+      <pubDate>Sat, 19 Dec 2026 20:01:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
