@@ -1,27 +1,6 @@
 {
   "history": [
     {
-      "timestamp": "2026-11-15T21:27:32.174831+00:00",
-      "feed": "inflearn_conference",
-      "status": "success",
-      "count": 0,
-      "message": "⚠️ 필터링된 영상 없음 - 빈 RSS 생성: docs/inflearn-conference.xml"
-    },
-    {
-      "timestamp": "2026-11-17T00:38:03.682697+00:00",
-      "feed": "velog_trending",
-      "status": "success",
-      "count": 30,
-      "message": "docs/velog-trending.xml 생성 완료"
-    },
-    {
-      "timestamp": "2026-11-17T00:38:03.910714+00:00",
-      "feed": "naver_conference",
-      "status": "success",
-      "count": 0,
-      "message": "⚠️ 필터링된 영상 없음 - 빈 RSS 생성: docs/naver-conference.xml"
-    },
-    {
       "timestamp": "2026-11-17T00:38:04.053034+00:00",
       "feed": "inflearn_conference",
       "status": "success",
@@ -692,6 +671,26 @@
     },
     {
       "timestamp": "2026-12-19T20:01:06.963845+00:00",
+      "feed": "inflearn_conference",
+      "status": "success",
+      "count": 0,
+      "message": "⚠️ 필터링된 영상 없음 - 빈 RSS 생성: docs/inflearn-conference.xml"
+    },
+    {
+      "timestamp": "2026-12-20T20:31:14.666285+00:00",
+      "feed": "velog_trending",
+      "status": "failure",
+      "error": "Timeout 30000ms exceeded."
+    },
+    {
+      "timestamp": "2026-12-20T20:31:15.910047+00:00",
+      "feed": "naver_conference",
+      "status": "success",
+      "count": 0,
+      "message": "⚠️ 필터링된 영상 없음 - 빈 RSS 생성: docs/naver-conference.xml"
+    },
+    {
+      "timestamp": "2026-12-20T20:31:16.957478+00:00",
       "feed": "inflearn_conference",
       "status": "success",
       "count": 0,
